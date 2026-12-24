@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>REPOSEM: commit etiketleme</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: #f7f6f3; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a66; --line: #e2e0da;
+    --accent: #2f5d8a; --add: #e6f4ea; --add-ink: #1b5e20; --del: #fdecea; --del-ink: #8e1b13;
+    --hunk: #eef2f8; --sel: #2f5d8a; --warn: #9a6700;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161614; --panel: #1f1f1d; --ink: #e9e7e1; --muted: #9a9890; --line: #34332f;
+      --accent: #7fa9d6; --add: #15301c; --add-ink: #a5d6a7; --del: #3a1a17; --del-ink: #f2b8b5;
+      --hunk: #1e2633; --sel: #7fa9d6; --warn: #e3b341;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line);
+           padding: 10px 20px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+  header h1 { font-size: 15px; margin: 0; font-weight: 600; }
+  .bar { flex: 1; min-width: 160px; height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+  .bar > div { height: 100%; background: var(--accent); width: 0; transition: width .2s; }
+  .count { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 13px; }
+  button, .btn { font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+                 border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 18px; padding: 18px 20px 60px; max-width: 1500px; margin: 0 auto; }
+  @media (max-width: 1000px) { main { grid-template-columns: 1fr; } }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+  .meta { display: flex; gap: 14px; flex-wrap: wrap; color: var(--muted); font-size: 13px; margin-bottom: 8px; }
+  .meta b { color: var(--ink); font-weight: 600; }
+  .meta a { color: var(--accent); }
+  .msg { white-space: pre-wrap; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px;
+         background: var(--bg); border-radius: 6px; padding: 10px 12px; max-height: 180px; overflow: auto; margin: 0; }
+  .tabs { display: flex; gap: 6px; margin: 14px 0 8px; align-items: center; }
+  .tabs button[aria-pressed="true"] { background: var(--accent); color: var(--panel); border-color: var(--accent); }
+  .tabs .hint { color: var(--muted); font-size: 12px; margin-left: 6px; }
+  pre.diff { margin: 0; font: 12px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; overflow: auto;
+             max-height: calc(100vh - 330px); min-height: 200px; border: 1px solid var(--line); border-radius: 6px; }
+  pre.diff span { display: block; padding: 0 10px; white-space: pre; }
+  .a { background: var(--add); color: var(--add-ink); }
+  .d { background: var(--del); color: var(--del-ink); }
+  .h { background: var(--hunk); color: var(--muted); }
+  .f { font-weight: 700; padding-top: 6px !important; border-top: 1px solid var(--line); }
+  .side { display: flex; flex-direction: column; gap: 14px; }
+  .side h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 0 0 8px; font-weight: 600; }
+  .choices { display: grid; gap: 6px; }
+  .choices button { text-align: left; padding: 8px 10px; display: flex; gap: 10px; align-items: baseline; }
+  .choices button kbd { min-width: 18px; text-align: center; }
+  .choices button[aria-pressed="true"] { background: var(--sel); color: var(--panel); border-color: var(--sel); }
+  .choices button[aria-pressed="true"] kbd { background: transparent; color: inherit; border-color: currentColor; }
+  .choices button:disabled { opacity: .4; cursor: default; }
+  kbd { font: 11px ui-monospace, Menlo, monospace; border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; color: var(--muted); }
+  textarea { width: 100%; min-height: 60px; font: inherit; font-size: 13px; padding: 6px 8px; border-radius: 6px;
+             border: 1px solid var(--line); background: var(--panel); color: var(--ink); resize: vertical; }
+  .nav { display: flex; gap: 6px; flex-wrap: wrap; }
+  .nav button { flex: 1; }
+  .status { font-size: 12px; color: var(--muted); min-height: 1em; }
+  .status.warn { color: var(--warn); }
+  details.codebook { font-size: 13.5px; }
+  details.codebook summary { cursor: pointer; font-weight: 600; }
+  details.codebook dl { margin: 8px 0 0; }
+  details.codebook dt { font-weight: 600; margin-top: 8px; }
+  details.codebook dd { margin: 2px 0 0; color: var(--muted); }
+  .keys { font-size: 12px; color: var(--muted); line-height: 1.8; }
+  .done { text-align: center; padding: 40px 20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>REPOSEM commit etiketleme</h1>
+  <div class="bar" aria-hidden="true"><div id="bar"></div></div>
+  <span class="count" id="count"></span>
+  <button id="jump" title="İlk etiketsiz öğeye git">İlk boş öğe</button>
+  <button id="export" title="Etiketleri JSON olarak indir">Dışa aktar</button>
+  <label class="btn" title="Daha önce dışa aktarılan JSON dosyasını yükle">İçe aktar
+    <input type="file" id="import" accept="application/json" hidden>
+  </label>
+</header>
+
+<main>
+  <section class="card" id="view">
+    <div class="meta">
+      <span><b id="pos"></b></span>
+      <span>Depo: <b id="repo"></b></span>
+      <span>Tarih: <b id="date"></b></span>
+      <span>Yazar: <b id="author"></b></span>
+      <a id="url" href="#" target="_blank" rel="noopener">GitHub'da aç</a>
+    </div>
+    <pre class="msg" id="message"></pre>
+    <div class="tabs">
+      <button id="tab-raw" aria-pressed="true">Diff</button>
+      <button id="tab-w" aria-pressed="false">Boşluk yok sayılmış diff (-w)</button>
+      <span class="hint">Geçiş: <kbd>D</kbd></span>
+    </div>
+    <pre class="diff" id="diff"></pre>
+  </section>
+
+  <aside class="side">
+    <div class="card">
+      <h2>Karar</h2>
+      <div class="choices" id="labels">
+        <button data-label="mechanical"><kbd>1</kbd><span>Mekanik: bir proje bu commit'i ignore dosyasına koyar</span></button>
+        <button data-label="mixed"><kbd>2</kbd><span>Karışık: mekanik değişiklik baskın, ama davranış değiştiren satır da var</span></button>
+        <button data-label="not"><kbd>3</kbd><span>Mekanik değil</span></button>
+        <button data-label="unsure"><kbd>4</kbd><span>Karar verilemiyor (diff okunamıyor veya yetersiz)</span></button>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Tür (1 veya 2 seçildiyse)</h2>
+      <div class="choices" id="cats">
+        <button data-cat="format"><kbd>F</kbd><span>Biçimlendirme, boşluk, girinti, satır sonu</span></button>
+        <button data-cat="lint"><kbd>L</kbd><span>Lint veya stil düzeltmesi, import sıralama</span></button>
+        <button data-cat="move"><kbd>M</kbd><span>Dosya taşıma veya toplu yeniden adlandırma</span></button>
+        <button data-cat="header"><kbd>H</kbd><span>Lisans veya telif başlığı</span></button>
+        <button data-cat="other"><kbd>O</kbd><span>Başka bir mekanik değişiklik (nota yaz)</span></button>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Not</h2>
+      <textarea id="note" placeholder="İsteğe bağlı. Kararsız kaldığın durumu kısaca yaz."></textarea>
+    </div>
+    <div class="card">
+      <div class="nav">
+        <button id="prev"><kbd>P</kbd> Önceki</button>
+        <button id="next">Sonraki <kbd>N</kbd></button>
+      </div>
+      <p class="status" id="status"></p>
+      <div class="keys">Kısayollar: <kbd>1</kbd>–<kbd>4</kbd> karar, <kbd>F</kbd> <kbd>L</kbd> <kbd>M</kbd> <kbd>H</kbd> <kbd>O</kbd> tür,
+        <kbd>D</kbd> diff görünümü, <kbd>N</kbd> veya <kbd>Enter</kbd> sonraki, <kbd>P</kbd> önceki. Not alanındayken kısayollar kapalıdır, çıkmak için <kbd>Esc</kbd>.</div>
+    </div>
+    <details class="card codebook" open>
+      <summary>Kod kitabı</summary>
+      <p>Tek soru: Bu commit'i bir proje <code>.git-blame-ignore-revs</code> dosyasına koyar mı? Yani commit satırların yazarını değiştiriyor, ama kodun davranışını değiştirmiyor mu?</p>
+      <dl>
+        <dt>1 Mekanik</dt>
+        <dd>Değişen satırların neredeyse tamamı davranışı değiştirmeyen bir düzen değişikliği. Örnekler: formatter çalıştırma, girinti veya satır sonu değişikliği, otomatik lint düzeltmesi, import sıralama, dosya taşıma, kod genelinde bir adın değiştirilmesi, lisans başlığı ekleme.</dd>
+        <dt>2 Karışık</dt>
+        <dd>Mekanik kısım baskın, ama elle yazılmış ve davranışı değiştiren satırlar da var. Örnek: formatter çalıştırılmış ve aynı commit'te bir hata düzeltilmiş.</dd>
+        <dt>3 Mekanik değil</dt>
+        <dd>Davranışı ya da içeriği değiştiren her commit. Sürüm veya bağımlılık güncellemesi, yeniden üretilmiş derleme çıktısı, belge içeriği, çeviri, yeni özellik ve hata düzeltmesi buraya girer.</dd>
+        <dt>4 Karar verilemiyor</dt>
+        <dd>Diff boş, ikili dosya ya da kesilmiş ve GitHub'da da anlaşılmıyor.</dd>
+      </dl>
+      <p>Commit mesajı tek başına yetmez. Karar diff'e dayanır. Mesaj "format" dese de davranış değişiyorsa 2 veya 3 seç.</p>
+    </details>
+  </aside>
+</main>
+
+<script id="items" type="application/json">__ITEMS__</script>
+<script>
+(() => {
+  const ITEMS = JSON.parse(document.getElementById("items").textContent);
+  const KEY = "reposem-human-v1";
+  const RATER = "author";
+  const state = JSON.parse(localStorage.getItem(KEY) || '{"pos":0,"answers":{}}');
+  let view = "raw";
+  const $ = id => document.getElementById(id);
+
+  function save() { localStorage.setItem(KEY, JSON.stringify(state)); }
+  function answer(id) { return state.answers[id] || (state.answers[id] = {}); }
+  function labelled() { return ITEMS.filter(it => state.answers[it.id] && state.answers[it.id].label).length; }
+
+  function esc(s) { return s.replace(/[&<>]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;"}[c])); }
+  function renderDiff(text) {
+    if (!text.trim()) return '<span class="h">(Bu görünümde değişen satır yok.)</span>';
+    return text.split("\n").map(l => {
+      let c = "";
+      if (l.startsWith("diff --git")) c = "f";
+      else if (l.startsWith("@@")) c = "h";
+      else if (l.startsWith("+") && !l.startsWith("+++")) c = "a";
+      else if (l.startsWith("-") && !l.startsWith("---")) c = "d";
+      return `<span class="${c}">${esc(l) || " "}</span>`;
+    }).join("");
+  }
+
+  function show() {
+    const it = ITEMS[state.pos];
+    const a = state.answers[it.id] || {};
+    $("pos").textContent = `${state.pos + 1} / ${ITEMS.length}`;
+    $("repo").textContent = it.repo;
+    $("date").textContent = it.date;
+    $("author").textContent = it.author;
+    $("url").href = it.url;
+    $("message").textContent = it.message || "(boş mesaj)";
+    $("diff").innerHTML = renderDiff(view === "raw" ? it.diff : it.diff_w);
+    $("diff").scrollTop = 0;
+    $("tab-raw").setAttribute("aria-pressed", view === "raw");
+    $("tab-w").setAttribute("aria-pressed", view === "w");
+    document.querySelectorAll("#labels button").forEach(b => b.setAttribute("aria-pressed", b.dataset.label === a.label));
+    const catOn = a.label === "mechanical" || a.label === "mixed";
+    document.querySelectorAll("#cats button").forEach(b => {
+      b.disabled = !catOn;
+      b.setAttribute("aria-pressed", catOn && b.dataset.cat === a.category);
+    });
+    $("note").value = a.note || "";
+    const n = labelled();
+    $("count").textContent = `${n} / ${ITEMS.length} etiketlendi`;
+    $("bar").style.width = `${100 * n / ITEMS.length}%`;
+    $("status").textContent = "";
+    $("status").className = "status";
+  }
+
+  function setLabel(label) {
+    const a = answer(ITEMS[state.pos].id);
+    a.label = label;
+    if (label === "not" || label === "unsure") delete a.category;
+    save(); show();
+  }
+  function setCat(cat) {
+    const a = answer(ITEMS[state.pos].id);
+    if (a.label !== "mechanical" && a.label !== "mixed") return;
+    a.category = cat; save(); show();
+  }
+  function go(delta) {
+    const a = state.answers[ITEMS[state.pos].id] || {};
+    if (delta > 0 && !a.label) { $("status").textContent = "Önce bir karar seç."; $("status").className = "status warn"; return; }
+    if (delta > 0 && (a.label === "mechanical" || a.label === "mixed") && !a.category) {
+      $("status").textContent = "Mekanik veya karışık için bir tür seç."; $("status").className = "status warn"; return;
+    }
+    const p = state.pos + delta;
+    if (p < 0) return;
+    if (p >= ITEMS.length) { finished(); return; }
+    state.pos = p; view = "raw"; save(); show();
+  }
+  function finished() {
+    const n = labelled();
+    $("status").textContent = n === ITEMS.length
+      ? "Bütün öğeler etiketlendi. Dışa aktar düğmesiyle dosyayı indir."
+      : `${ITEMS.length - n} öğe etiketsiz. "İlk boş öğe" düğmesini kullan.`;
+    $("status").className = "status warn";
+  }
+
+  document.querySelectorAll("#labels button").forEach(b => b.onclick = () => setLabel(b.dataset.label));
+  document.querySelectorAll("#cats button").forEach(b => b.onclick = () => setCat(b.dataset.cat));
+  $("prev").onclick = () => go(-1);
+  $("next").onclick = () => go(1);
+  $("tab-raw").onclick = () => { view = "raw"; show(); };
+  $("tab-w").onclick = () => { view = "w"; show(); };
+  $("note").oninput = e => { answer(ITEMS[state.pos].id).note = e.target.value; save(); };
+  $("jump").onclick = () => {
+    const i = ITEMS.findIndex(it => !(state.answers[it.id] && state.answers[it.id].label));
+    if (i >= 0) { state.pos = i; view = "raw"; save(); show(); } else finished();
+  };
+  $("export").onclick = () => {
+    const out = { rater: RATER, exported: new Date().toISOString(), items: ITEMS.length,
+                  answers: ITEMS.map(it => ({ id: it.id, repo: it.repo, sha: it.sha, ...(state.answers[it.id] || {}) })) };
+    const blob = new Blob([JSON.stringify(out, null, 1)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `reposem-labels-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+  };
+  $("import").onchange = async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try {
+      const data = JSON.parse(await f.text());
+      for (const r of data.answers || []) {
+        const { id, repo, sha, ...rest } = r;
+        if (rest.label) state.answers[id] = rest;
+      }
+      save(); show();
+      $("status").textContent = "Etiketler yüklendi."; $("status").className = "status";
+    } catch { $("status").textContent = "Dosya okunamadı."; $("status").className = "status warn"; }
+    e.target.value = "";
+  };
+
+  document.addEventListener("keydown", e => {
+    if (e.target.tagName === "TEXTAREA") { if (e.key === "Escape") e.target.blur(); return; }
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const k = e.key.toLowerCase();
+    const L = { "1": "mechanical", "2": "mixed", "3": "not", "4": "unsure" };
+    const C = { f: "format", l: "lint", m: "move", h: "header", o: "other" };
+    if (L[k]) setLabel(L[k]);
+    else if (C[k]) setCat(C[k]);
+    else if (k === "d") { view = view === "raw" ? "w" : "raw"; show(); }
+    else if (k === "n" || k === "enter") { e.preventDefault(); go(1); }
+    else if (k === "p") go(-1);
+    else return;
+  });
+
+  show();
+})();
+</script>
+</body>
+</html>

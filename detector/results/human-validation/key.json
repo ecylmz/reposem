@@ -1,0 +1,1931 @@
+{
+ "threshold": 0.8972215572943543,
+ "sizes": {
+  "A": 100,
+  "B": 40,
+  "C": 50,
+  "D": 50
+ },
+ "items": [
+  {
+   "stratum": "A",
+   "repo": "oldratlee/useful-scripts",
+   "sha": "3b92d9d11e79c9b5e36360680701e9bf055cdf4a",
+   "score": 0.9257,
+   "pool_size": 203,
+   "id": "i134"
+  },
+  {
+   "stratum": "A",
+   "repo": "gka/chroma.js",
+   "sha": "97cc4223f4278aabc3fe99275305a759b1cbdaae",
+   "score": 0.9166,
+   "pool_size": 203,
+   "id": "i093"
+  },
+  {
+   "stratum": "A",
+   "repo": "ai/easings.net",
+   "sha": "8ae1c7ff86be537725d10a6c59d976951ff0e088",
+   "score": 0.9545,
+   "pool_size": 203,
+   "id": "i131"
+  },
+  {
+   "stratum": "A",
+   "repo": "ratatui/ratatui",
+   "sha": "910ad00059c3603ba6b1751c95783f974fde88a1",
+   "score": 0.9855,
+   "pool_size": 203,
+   "id": "i228"
+  },
+  {
+   "stratum": "A",
+   "repo": "kanidm/kanidm",
+   "sha": "7964f55d59213abbe1ec18a492f0abd4ed2a173b",
+   "score": 0.9573,
+   "pool_size": 203,
+   "id": "i058"
+  },
+  {
+   "stratum": "A",
+   "repo": "kwsch/PKHeX",
+   "sha": "6441bdadd8ad664bb720d67ad81573958374f1ef",
+   "score": 0.9069,
+   "pool_size": 203,
+   "id": "i156"
+  },
+  {
+   "stratum": "A",
+   "repo": "crimera/piko",
+   "sha": "1fbaf6d79b1836e32d21de3bdbb3d4162b6dbe2d",
+   "score": 0.9549,
+   "pool_size": 203,
+   "id": "i188"
+  },
+  {
+   "stratum": "A",
+   "repo": "brunch/brunch",
+   "sha": "246f88403eb35a96c5136bc2a1619c3f67882911",
+   "score": 0.9433,
+   "pool_size": 203,
+   "id": "i162"
+  },
+  {
+   "stratum": "A",
+   "repo": "thephpleague/flysystem",
+   "sha": "6b81890fd8600da53af5b1f3cefd8410f76f3aba",
+   "score": 0.9483,
+   "pool_size": 203,
+   "id": "i017"
+  },
+  {
+   "stratum": "A",
+   "repo": "AssetRipper/AssetRipper",
+   "sha": "30d743b2d4bcebc76923fd6855226648dc0595f0",
+   "score": 0.9165,
+   "pool_size": 203,
+   "id": "i237"
+  },
+  {
+   "stratum": "A",
+   "repo": "openai/tart",
+   "sha": "3d0d889c99b68f133c123f61e25c5d6a90b5ecfd",
+   "score": 0.9212,
+   "pool_size": 203,
+   "id": "i207"
+  },
+  {
+   "stratum": "A",
+   "repo": "gpuweb/gpuweb",
+   "sha": "e86e3553e038f96c21dbb19a339db66bbf9cf1c6",
+   "score": 0.915,
+   "pool_size": 203,
+   "id": "i166"
+  },
+  {
+   "stratum": "A",
+   "repo": "google/go-cloud",
+   "sha": "7df327b483534e074a147a92107f308c8003d86b",
+   "score": 0.9025,
+   "pool_size": 203,
+   "id": "i125"
+  },
+  {
+   "stratum": "A",
+   "repo": "joeldev/JLRoutes",
+   "sha": "f94df125ab7ac7658d146c3bf4abb1b617b444ce",
+   "score": 0.9639,
+   "pool_size": 203,
+   "id": "i219"
+  },
+  {
+   "stratum": "A",
+   "repo": "TanStack/virtual",
+   "sha": "eebc3e7b940008d290139270ce3c89ab8dcd0216",
+   "score": 0.9007,
+   "pool_size": 203,
+   "id": "i068"
+  },
+  {
+   "stratum": "A",
+   "repo": "Fincept-Corporation/FinceptTerminal",
+   "sha": "e38d5303b518be46e3206c0cde546573d6d516db",
+   "score": 0.9731,
+   "pool_size": 203,
+   "id": "i165"
+  },
+  {
+   "stratum": "A",
+   "repo": "alibaba/rax",
+   "sha": "e4f329d0231a4f6146107786c73b42d724f7bad0",
+   "score": 0.9576,
+   "pool_size": 203,
+   "id": "i222"
+  },
+  {
+   "stratum": "A",
+   "repo": "derv82/wifite2",
+   "sha": "34d6b69b4823db7afa662b0e3ae00197fb216baf",
+   "score": 0.9366,
+   "pool_size": 203,
+   "id": "i180"
+  },
+  {
+   "stratum": "A",
+   "repo": "UnigramDev/Unigram",
+   "sha": "ea1d1f4a04c879480af60b302a0a69298af2975d",
+   "score": 0.9447,
+   "pool_size": 203,
+   "id": "i026"
+  },
+  {
+   "stratum": "A",
+   "repo": "apache/mesos",
+   "sha": "61823d33fce0a79a67db3ff29bbfff2e565fbf76",
+   "score": 0.9001,
+   "pool_size": 203,
+   "id": "i171"
+  },
+  {
+   "stratum": "A",
+   "repo": "clap-rs/clap",
+   "sha": "d0abb378b08fcf6a93a25c53cb5b8bfcf1de56ed",
+   "score": 0.9463,
+   "pool_size": 203,
+   "id": "i024"
+  },
+  {
+   "stratum": "A",
+   "repo": "datajuicer/data-juicer",
+   "sha": "1554138a78e92db882bb07fe68289c4d05f099c2",
+   "score": 0.9231,
+   "pool_size": 203,
+   "id": "i139"
+  },
+  {
+   "stratum": "A",
+   "repo": "FLEXTool/FLEX",
+   "sha": "795cff68fd25fe790bf43d824664ce4dc876f2ae",
+   "score": 0.9853,
+   "pool_size": 203,
+   "id": "i118"
+  },
+  {
+   "stratum": "A",
+   "repo": "JordanKnott/taskcafe",
+   "sha": "dc4792f7c215c4260e3cb81ce12bfe6a8f78f480",
+   "score": 0.9315,
+   "pool_size": 203,
+   "id": "i203"
+  },
+  {
+   "stratum": "A",
+   "repo": "jordansissel/fpm",
+   "sha": "a04a3bcb9a1954acc35a4986906736f73803f5e4",
+   "score": 0.9235,
+   "pool_size": 203,
+   "id": "i230"
+  },
+  {
+   "stratum": "A",
+   "repo": "openai/parameter-golf",
+   "sha": "e648137704c0020faff5ca26c9b9d5de76bba6f9",
+   "score": 0.9249,
+   "pool_size": 203,
+   "id": "i140"
+  },
+  {
+   "stratum": "A",
+   "repo": "technomancy/leiningen",
+   "sha": "9ecf3e4c53bdbbd4971d34b6a12a2c2b4b0a5735",
+   "score": 0.9409,
+   "pool_size": 203,
+   "id": "i181"
+  },
+  {
+   "stratum": "A",
+   "repo": "Hacker0x01/react-datepicker",
+   "sha": "1994cb5394cced3458ee94df53a70718ddc03119",
+   "score": 0.9482,
+   "pool_size": 203,
+   "id": "i208"
+  },
+  {
+   "stratum": "A",
+   "repo": "egoist/tsup",
+   "sha": "b537d3726981e36f93b85874fb5a990875f83e77",
+   "score": 0.9912,
+   "pool_size": 203,
+   "id": "i104"
+  },
+  {
+   "stratum": "A",
+   "repo": "nmslib/hnswlib",
+   "sha": "f069830cc1f962d1b05af9f6a9ed9978cd09c933",
+   "score": 0.9417,
+   "pool_size": 203,
+   "id": "i112"
+  },
+  {
+   "stratum": "A",
+   "repo": "octalmage/robotjs",
+   "sha": "7408f74056a96827dbc6e75b678bcf98da9c1074",
+   "score": 0.9095,
+   "pool_size": 203,
+   "id": "i197"
+  },
+  {
+   "stratum": "A",
+   "repo": "filamentphp/filament",
+   "sha": "a70a0560232f6f027e4ad8353c6b9d8d5db99239",
+   "score": 0.9154,
+   "pool_size": 203,
+   "id": "i141"
+  },
+  {
+   "stratum": "A",
+   "repo": "filhodanuvem/gitql",
+   "sha": "7f4dc1371bb48ac9b1f4737ae6a9f57294140312",
+   "score": 0.9777,
+   "pool_size": 203,
+   "id": "i082"
+  },
+  {
+   "stratum": "A",
+   "repo": "pppscn/SmsForwarder",
+   "sha": "9d75554df076904d45b7403fa1b7e13624cda734",
+   "score": 0.9225,
+   "pool_size": 203,
+   "id": "i100"
+  },
+  {
+   "stratum": "A",
+   "repo": "hyperium/hyper",
+   "sha": "f44f7265e09d2192d4bab4f22688e4e0c820c6a2",
+   "score": 0.9493,
+   "pool_size": 203,
+   "id": "i200"
+  },
+  {
+   "stratum": "A",
+   "repo": "mathjax/MathJax",
+   "sha": "b1a7162f367d40fcd0bb2f45b3e7317f5654f8a7",
+   "score": 0.8995,
+   "pool_size": 203,
+   "id": "i015"
+  },
+  {
+   "stratum": "A",
+   "repo": "wulkano/Kap",
+   "sha": "7d1dd193d1bdab20f1248009c62555140575af08",
+   "score": 0.9534,
+   "pool_size": 203,
+   "id": "i094"
+  },
+  {
+   "stratum": "A",
+   "repo": "bharathgs/Awesome-pytorch-list",
+   "sha": "2583bcab888aa7be0f5a6722a862d5324a7af74e",
+   "score": 0.9038,
+   "pool_size": 203,
+   "id": "i005"
+  },
+  {
+   "stratum": "A",
+   "repo": "SwiftyJSON/SwiftyJSON",
+   "sha": "1609d5a7fc5ee84bd69cf253b19f0a15c264042d",
+   "score": 0.9608,
+   "pool_size": 203,
+   "id": "i204"
+  },
+  {
+   "stratum": "A",
+   "repo": "drawrowfly/tiktok-scraper",
+   "sha": "2fb67f18a0e8b728978241fde6fd2b27eaa07321",
+   "score": 0.9385,
+   "pool_size": 203,
+   "id": "i013"
+  },
+  {
+   "stratum": "A",
+   "repo": "modelcontextprotocol/go-sdk",
+   "sha": "619bc41581e699bf64ad13ec334fadd2fbc327a0",
+   "score": 0.9004,
+   "pool_size": 203,
+   "id": "i054"
+  },
+  {
+   "stratum": "A",
+   "repo": "mmp/pbrt-v3",
+   "sha": "9c7cb106aa636553a2b93fa1749564f03ce062bb",
+   "score": 0.9806,
+   "pool_size": 203,
+   "id": "i227"
+  },
+  {
+   "stratum": "A",
+   "repo": "InternLM/lmdeploy",
+   "sha": "208b6841d3942b1cf1f120c1caa803a760411897",
+   "score": 0.9594,
+   "pool_size": 203,
+   "id": "i119"
+  },
+  {
+   "stratum": "A",
+   "repo": "amejiarosario/dsa.js-data-structures-algorithms-javascript",
+   "sha": "f592ff87a0a1424cd3062b5f8b0295bb99dc1786",
+   "score": 0.9729,
+   "pool_size": 203,
+   "id": "i029"
+  },
+  {
+   "stratum": "A",
+   "repo": "crmeb/CRMEB",
+   "sha": "78c3b71524afdecffddcb01c04a99dc947eed68f",
+   "score": 0.8992,
+   "pool_size": 203,
+   "id": "i003"
+  },
+  {
+   "stratum": "A",
+   "repo": "requarks/wiki",
+   "sha": "5ba36ee421a1ec1bc95b72e76b7185672355899b",
+   "score": 0.9054,
+   "pool_size": 203,
+   "id": "i027"
+  },
+  {
+   "stratum": "A",
+   "repo": "PBH-BTN/PeerBanHelper",
+   "sha": "38db3c73eb8674849bb76ab30643b8896d08b7d5",
+   "score": 0.9511,
+   "pool_size": 203,
+   "id": "i043"
+  },
+  {
+   "stratum": "A",
+   "repo": "stanfordnlp/dspy",
+   "sha": "5d9e448fda2d826a8e26bc490feffffce79fc7b8",
+   "score": 0.9068,
+   "pool_size": 203,
+   "id": "i041"
+  },
+  {
+   "stratum": "A",
+   "repo": "spotDL/spotify-downloader",
+   "sha": "9d558752d7f7109dc49e586fa20bc21d3d3065c1",
+   "score": 0.9204,
+   "pool_size": 203,
+   "id": "i099"
+  },
+  {
+   "stratum": "A",
+   "repo": "mac-cain13/R.swift",
+   "sha": "e20275091819733db18f617e766e3d662e6c911d",
+   "score": 0.9487,
+   "pool_size": 203,
+   "id": "i226"
+  },
+  {
+   "stratum": "A",
+   "repo": "vuejs/awesome-vue",
+   "sha": "63ecaf71f13c1595cd87a9d4aecb84473595ae16",
+   "score": 0.928,
+   "pool_size": 203,
+   "id": "i035"
+  },
+  {
+   "stratum": "A",
+   "repo": "preservim/tagbar",
+   "sha": "b607006c56b638c2eddb4b48d8d55c7a81855c8b",
+   "score": 0.9391,
+   "pool_size": 203,
+   "id": "i152"
+  },
+  {
+   "stratum": "A",
+   "repo": "wix/react-native-navigation",
+   "sha": "6cead57c5f6acc4b761332e4249f28c1cef581b7",
+   "score": 0.9123,
+   "pool_size": 203,
+   "id": "i194"
+  },
+  {
+   "stratum": "A",
+   "repo": "huggingface/pytorch-image-models",
+   "sha": "0df212b369a5385b16dfe513d5143a7311ea1ddc",
+   "score": 0.9002,
+   "pool_size": 203,
+   "id": "i025"
+  },
+  {
+   "stratum": "A",
+   "repo": "sirredbeard/awesome-wsl",
+   "sha": "221accff78af714c576fddd2805e1ca0e8e7377d",
+   "score": 0.8982,
+   "pool_size": 203,
+   "id": "i164"
+  },
+  {
+   "stratum": "A",
+   "repo": "vuejs/vuepress",
+   "sha": "7d8c08a98b048807d6a83f2498880369ef83c8ec",
+   "score": 0.9008,
+   "pool_size": 203,
+   "id": "i163"
+  },
+  {
+   "stratum": "A",
+   "repo": "rasbt/LLMs-from-scratch",
+   "sha": "c745ded43dfddd13540bcfdc287eba20da920df2",
+   "score": 0.9212,
+   "pool_size": 203,
+   "id": "i109"
+  },
+  {
+   "stratum": "A",
+   "repo": "uikit/uikit",
+   "sha": "e6342cf2e0cd2b2e56ec1b948336c23b56495bb1",
+   "score": 0.9586,
+   "pool_size": 203,
+   "id": "i178"
+  },
+  {
+   "stratum": "A",
+   "repo": "go-pg/pg",
+   "sha": "782c9d35ba243106ba6445fc753c3ac6a14c3324",
+   "score": 0.9688,
+   "pool_size": 203,
+   "id": "i159"
+  },
+  {
+   "stratum": "A",
+   "repo": "d2lang/d2",
+   "sha": "2cea6ba7f00307a5590fa8706be3c185d957881c",
+   "score": 0.9431,
+   "pool_size": 203,
+   "id": "i046"
+  },
+  {
+   "stratum": "A",
+   "repo": "BishopFox/sliver",
+   "sha": "e89280d64a09a7a6f8879d2540a709d53290f116",
+   "score": 0.9165,
+   "pool_size": 203,
+   "id": "i022"
+  },
+  {
+   "stratum": "A",
+   "repo": "turbot/steampipe",
+   "sha": "ef845286c1bdb587bf9e88a837b4ad0c9ea6fcce",
+   "score": 0.9515,
+   "pool_size": 203,
+   "id": "i136"
+  },
+  {
+   "stratum": "A",
+   "repo": "ethz-asl/kalibr",
+   "sha": "f36b58b4a4e4ef591f82e0b76c1bbc4b02ba9551",
+   "score": 0.9177,
+   "pool_size": 203,
+   "id": "i039"
+  },
+  {
+   "stratum": "A",
+   "repo": "Tencent/MMKV",
+   "sha": "dbd09496f6ef3b1edfb7fc26e0471e8b77d256ce",
+   "score": 0.9777,
+   "pool_size": 203,
+   "id": "i126"
+  },
+  {
+   "stratum": "A",
+   "repo": "Baekalfen/PyBoy",
+   "sha": "789adfe284e55b202cf04c1b145296dd00b65c9c",
+   "score": 0.9024,
+   "pool_size": 203,
+   "id": "i087"
+  },
+  {
+   "stratum": "A",
+   "repo": "ml-explore/mlx-examples",
+   "sha": "1900564f59c6592570828e2582566017360b49d9",
+   "score": 0.9244,
+   "pool_size": 203,
+   "id": "i069"
+  },
+  {
+   "stratum": "A",
+   "repo": "MithrilJS/mithril.js",
+   "sha": "7c5024f921e2f29f9e3f21ad8474f2d994f1af3b",
+   "score": 0.9254,
+   "pool_size": 203,
+   "id": "i220"
+  },
+  {
+   "stratum": "A",
+   "repo": "telekom-security/tpotce",
+   "sha": "c659572df1f143fbcecb56515497fcd87f9f0ad9",
+   "score": 0.908,
+   "pool_size": 203,
+   "id": "i168"
+  },
+  {
+   "stratum": "A",
+   "repo": "antoniaci/blackbird",
+   "sha": "0afed42fa4a7ee64f8d65d0fbf4534f88cf64beb",
+   "score": 0.9791,
+   "pool_size": 203,
+   "id": "i045"
+  },
+  {
+   "stratum": "A",
+   "repo": "e2b-dev/fragments",
+   "sha": "3c4c22cc813ad1134024f283d5855356ad2e3b91",
+   "score": 0.9279,
+   "pool_size": 203,
+   "id": "i072"
+  },
+  {
+   "stratum": "A",
+   "repo": "cocos2d/cocos2d-x",
+   "sha": "11bbeb4a30106a16dc876f261a01101b70c62ed3",
+   "score": 0.9009,
+   "pool_size": 203,
+   "id": "i121"
+  },
+  {
+   "stratum": "A",
+   "repo": "guardicore/monkey",
+   "sha": "e74e20536892f756c934f31dd5f2ba1e4acbb8b1",
+   "score": 0.8996,
+   "pool_size": 203,
+   "id": "i158"
+  },
+  {
+   "stratum": "A",
+   "repo": "google/grr",
+   "sha": "394f04550627dc3f30925ff3fff6d4bdb7ea332a",
+   "score": 0.9731,
+   "pool_size": 203,
+   "id": "i191"
+  },
+  {
+   "stratum": "A",
+   "repo": "JunkFood02/Seal",
+   "sha": "33b6922eb35d7152f3a78c9ef3f87c1231fb4919",
+   "score": 0.9375,
+   "pool_size": 203,
+   "id": "i073"
+  },
+  {
+   "stratum": "A",
+   "repo": "racket/racket",
+   "sha": "00ada47764330139e75cbb792a2aa71311745885",
+   "score": 0.9578,
+   "pool_size": 203,
+   "id": "i056"
+  },
+  {
+   "stratum": "A",
+   "repo": "apache/datafusion",
+   "sha": "4055c003c8a5a3ee672f48f09fe57b43432c3fdb",
+   "score": 0.9122,
+   "pool_size": 203,
+   "id": "i234"
+  },
+  {
+   "stratum": "A",
+   "repo": "newsnext/newsnow",
+   "sha": "2ed57d598b8c2b295350d8502882ac5de449283b",
+   "score": 0.9084,
+   "pool_size": 203,
+   "id": "i215"
+  },
+  {
+   "stratum": "A",
+   "repo": "artilleryio/artillery",
+   "sha": "4b268b5b594b6964330325606ddaa8ee74b04dd6",
+   "score": 0.9807,
+   "pool_size": 203,
+   "id": "i236"
+  },
+  {
+   "stratum": "A",
+   "repo": "redis/lettuce",
+   "sha": "0364c29a1107dd09e5ff678ca07d41ab36b81530",
+   "score": 0.9894,
+   "pool_size": 203,
+   "id": "i182"
+  },
+  {
+   "stratum": "A",
+   "repo": "hibiken/asynq",
+   "sha": "604175e6ca4136dd5345e6351e779187cad2843f",
+   "score": 0.9721,
+   "pool_size": 203,
+   "id": "i198"
+  },
+  {
+   "stratum": "A",
+   "repo": "hypit-ai/hypit",
+   "sha": "02c2b162caa58900683b8fac8caac41762fb63af",
+   "score": 0.9249,
+   "pool_size": 203,
+   "id": "i111"
+  },
+  {
+   "stratum": "A",
+   "repo": "jackc/pgx",
+   "sha": "72cc95e4dd18576691da38c46c7e6a101869c10a",
+   "score": 0.9152,
+   "pool_size": 203,
+   "id": "i146"
+  },
+  {
+   "stratum": "A",
+   "repo": "jlcodes99/cockpit-tools",
+   "sha": "9fc6361a63e31798f339883ef3260584d53dde9a",
+   "score": 0.8988,
+   "pool_size": 203,
+   "id": "i209"
+  },
+  {
+   "stratum": "A",
+   "repo": "logto-io/logto",
+   "sha": "e1de6c0a20803717c94e283f83a180c015f04a49",
+   "score": 0.9071,
+   "pool_size": 203,
+   "id": "i085"
+  },
+  {
+   "stratum": "A",
+   "repo": "bytedance/flowgram.ai",
+   "sha": "676e2202eb82d67366bad0fa66fb99ebe97b2554",
+   "score": 0.9237,
+   "pool_size": 203,
+   "id": "i065"
+  },
+  {
+   "stratum": "A",
+   "repo": "JanDeDobbeleer/oh-my-posh",
+   "sha": "2585b90946cfe3b7dd2824afc08193f0abfdd328",
+   "score": 0.9157,
+   "pool_size": 203,
+   "id": "i157"
+  },
+  {
+   "stratum": "A",
+   "repo": "DarthTon/Blackbone",
+   "sha": "eb8e9fd21e0091fbb393952d7e8d5dea04ded3a3",
+   "score": 0.9447,
+   "pool_size": 203,
+   "id": "i172"
+  },
+  {
+   "stratum": "A",
+   "repo": "addyosmani/backbone-fundamentals",
+   "sha": "f78c4510e5385dc6e1849559b00a1563bbc6d75c",
+   "score": 0.9304,
+   "pool_size": 203,
+   "id": "i028"
+  },
+  {
+   "stratum": "A",
+   "repo": "glideapps/quicktype",
+   "sha": "7599c476f860ff6a60dca93e3cebfeed84dbdf75",
+   "score": 0.9049,
+   "pool_size": 203,
+   "id": "i067"
+  },
+  {
+   "stratum": "A",
+   "repo": "mgechev/javascript-algorithms",
+   "sha": "50663769a7481ca082b3310bc9323d230b87edae",
+   "score": 0.9018,
+   "pool_size": 203,
+   "id": "i089"
+  },
+  {
+   "stratum": "A",
+   "repo": "transloadit/uppy",
+   "sha": "5630f7dc07401b5a4f5d0c6a2ac8e97a715d61f7",
+   "score": 0.9661,
+   "pool_size": 203,
+   "id": "i009"
+  },
+  {
+   "stratum": "A",
+   "repo": "bleachbit/bleachbit",
+   "sha": "4b715f320e13c70bf0d45e4402915b0189b68024",
+   "score": 0.9013,
+   "pool_size": 203,
+   "id": "i105"
+  },
+  {
+   "stratum": "A",
+   "repo": "alacritty/alacritty",
+   "sha": "12afbd007db8a8995617b3e7ebda3840860bbadc",
+   "score": 0.9373,
+   "pool_size": 203,
+   "id": "i060"
+  },
+  {
+   "stratum": "A",
+   "repo": "burrowers/garble",
+   "sha": "87ebebb520af0cc1fbb0978025a416aa8c5a2300",
+   "score": 0.9843,
+   "pool_size": 203,
+   "id": "i038"
+  },
+  {
+   "stratum": "A",
+   "repo": "hust-open-atom-club/linux-insides-zh",
+   "sha": "e006dc83a7d570ee2d5ba5c47924b7aaa9f1f1b0",
+   "score": 0.9168,
+   "pool_size": 203,
+   "id": "i233"
+  },
+  {
+   "stratum": "A",
+   "repo": "transitive-bullshit/nextjs-notion-starter-kit",
+   "sha": "3a229e357c671d95df6ef7aa3d87f253eecfdb5a",
+   "score": 0.9036,
+   "pool_size": 203,
+   "id": "i096"
+  },
+  {
+   "stratum": "A",
+   "repo": "jordansissel/fpm",
+   "sha": "42f2660a5828191140e198bac3e65580996c6817",
+   "score": 0.9285,
+   "pool_size": 203,
+   "id": "i032"
+  },
+  {
+   "stratum": "A",
+   "repo": "stanfordnlp/dspy",
+   "sha": "2787453581a322e19cd597a3372d70c0fa05c310",
+   "score": 0.9455,
+   "pool_size": 203,
+   "id": "i232"
+  },
+  {
+   "stratum": "A",
+   "repo": "Tencent/MMKV",
+   "sha": "1e561656cd8fcc94cda4ec5953a3c4b1616aadbb",
+   "score": 0.925,
+   "pool_size": 203,
+   "id": "i061"
+  },
+  {
+   "stratum": "A",
+   "repo": "ratatui/ratatui",
+   "sha": "f24517bc5a50a12ae9edebdaa24c9bc5e06debba",
+   "score": 0.9627,
+   "pool_size": 203,
+   "id": "i192"
+  },
+  {
+   "stratum": "B",
+   "repo": "gpuweb/gpuweb",
+   "sha": "5cdf01f264ac12020c404294e987b2d57325c78b",
+   "score": 0.0271,
+   "pool_size": 29705,
+   "id": "i037"
+  },
+  {
+   "stratum": "B",
+   "repo": "hyprland-community/awesome-hyprland",
+   "sha": "7a9ca0b3d4d028bf8a9a1aff4809efd0657f7cd6",
+   "score": 0.0265,
+   "pool_size": 29705,
+   "id": "i122"
+  },
+  {
+   "stratum": "B",
+   "repo": "uikit/uikit",
+   "sha": "41c9181de4a0a6067fd596f65ad5fd4954024dea",
+   "score": 0.0388,
+   "pool_size": 29705,
+   "id": "i212"
+  },
+  {
+   "stratum": "B",
+   "repo": "zhaoxin94/awesome-domain-adaptation",
+   "sha": "9dea81c7d9d60b3282ccf86d6e30db064ab16855",
+   "score": 0.031,
+   "pool_size": 29705,
+   "id": "i004"
+  },
+  {
+   "stratum": "B",
+   "repo": "backnotprop/plannotator",
+   "sha": "ec8342c34a6f71df88baa3a4d65c13cc1f8ea58e",
+   "score": 0.0653,
+   "pool_size": 29705,
+   "id": "i201"
+  },
+  {
+   "stratum": "B",
+   "repo": "huggingface/pytorch-image-models",
+   "sha": "47a7b3b5b13cf7a119c736617f4f128aa6489796",
+   "score": 0.0367,
+   "pool_size": 29705,
+   "id": "i169"
+  },
+  {
+   "stratum": "B",
+   "repo": "QwenLM/Qwen3",
+   "sha": "1e564aaaa66e2bb407ed61d8f45fe4c36c562115",
+   "score": 0.1574,
+   "pool_size": 29705,
+   "id": "i129"
+  },
+  {
+   "stratum": "B",
+   "repo": "modelcontextprotocol/go-sdk",
+   "sha": "e9c5ea242370640778507b8a542dd40de4fa1d01",
+   "score": 0.1171,
+   "pool_size": 29705,
+   "id": "i183"
+  },
+  {
+   "stratum": "B",
+   "repo": "newsnext/newsnow",
+   "sha": "41e746239730e3ee505ee05bf36b992562fc234c",
+   "score": 0.031,
+   "pool_size": 29705,
+   "id": "i161"
+  },
+  {
+   "stratum": "B",
+   "repo": "jlcodes99/cockpit-tools",
+   "sha": "018555dfc5ae558dfe5945b85953d858c1e87dcf",
+   "score": 0.0448,
+   "pool_size": 29705,
+   "id": "i199"
+  },
+  {
+   "stratum": "B",
+   "repo": "rasbt/LLMs-from-scratch",
+   "sha": "c6b8332a597d84f8b5a40e9eb7644b61c721af09",
+   "score": 0.0404,
+   "pool_size": 29705,
+   "id": "i223"
+  },
+  {
+   "stratum": "B",
+   "repo": "skim-rs/skim",
+   "sha": "95f09a455ad2551aefa7398cb273fa8002a9d317",
+   "score": 0.0662,
+   "pool_size": 29705,
+   "id": "i070"
+  },
+  {
+   "stratum": "B",
+   "repo": "jordansissel/fpm",
+   "sha": "5b942f27106eb8965460c6835eacf5026d0abbca",
+   "score": 0.0563,
+   "pool_size": 29705,
+   "id": "i002"
+  },
+  {
+   "stratum": "B",
+   "repo": "BetaSu/just-react",
+   "sha": "2316f46f026e330c2a0ec81207870fb281e7e163",
+   "score": 0.0375,
+   "pool_size": 29705,
+   "id": "i231"
+  },
+  {
+   "stratum": "B",
+   "repo": "requarks/wiki",
+   "sha": "eb66ae608843501ae41b6189237171976641ce6b",
+   "score": 0.0704,
+   "pool_size": 29705,
+   "id": "i193"
+  },
+  {
+   "stratum": "B",
+   "repo": "gka/chroma.js",
+   "sha": "7fe8198ffea76a7e379f1935d3a3acb48beec713",
+   "score": 0.3654,
+   "pool_size": 29705,
+   "id": "i150"
+  },
+  {
+   "stratum": "B",
+   "repo": "mgechev/javascript-algorithms",
+   "sha": "51b9215911dc5e9e90bb64733b9cebfafdcedfc6",
+   "score": 0.0252,
+   "pool_size": 29705,
+   "id": "i229"
+  },
+  {
+   "stratum": "B",
+   "repo": "vuejs/awesome-vue",
+   "sha": "469692f49fcc458796dc21438e4451e1342a588f",
+   "score": 0.0309,
+   "pool_size": 29705,
+   "id": "i153"
+  },
+  {
+   "stratum": "B",
+   "repo": "PBH-BTN/PeerBanHelper",
+   "sha": "2c572c22bd56f30801d5293ff4ddb54515b11962",
+   "score": 0.1893,
+   "pool_size": 29705,
+   "id": "i071"
+  },
+  {
+   "stratum": "B",
+   "repo": "dabeaz-course/practical-python",
+   "sha": "5cf8ec3593f85a59522b684f7df6e38b97aafec3",
+   "score": 0.051,
+   "pool_size": 29705,
+   "id": "i239"
+  },
+  {
+   "stratum": "B",
+   "repo": "hypit-ai/hypit",
+   "sha": "5d257c5a50291398d2bca34afb93c22f1ab5c295",
+   "score": 0.0297,
+   "pool_size": 29705,
+   "id": "i088"
+  },
+  {
+   "stratum": "B",
+   "repo": "ethz-asl/kalibr",
+   "sha": "004fc9cb742cca5fe916407e1248ee83d9ec5c63",
+   "score": 0.0418,
+   "pool_size": 29705,
+   "id": "i063"
+  },
+  {
+   "stratum": "B",
+   "repo": "ibireme/YYKit",
+   "sha": "4e64b2d0b67fc3044bfed407c47f9125171e41dc",
+   "score": 0.8412,
+   "pool_size": 29705,
+   "id": "i019"
+  },
+  {
+   "stratum": "B",
+   "repo": "logto-io/logto",
+   "sha": "adbed8e47da729897a2fab4c2eeaeaaf66d1f929",
+   "score": 0.0561,
+   "pool_size": 29705,
+   "id": "i050"
+  },
+  {
+   "stratum": "B",
+   "repo": "AssetRipper/AssetRipper",
+   "sha": "dabd4fd5f8775f7b07dd406ecb8e51d12311e616",
+   "score": 0.0529,
+   "pool_size": 29705,
+   "id": "i092"
+  },
+  {
+   "stratum": "B",
+   "repo": "vuejs/vuepress",
+   "sha": "f7a78b4f38e79a6fe4e55b2e37c1b0caa298fc52",
+   "score": 0.0563,
+   "pool_size": 29705,
+   "id": "i114"
+  },
+  {
+   "stratum": "B",
+   "repo": "Hacker0x01/react-datepicker",
+   "sha": "d31214d1458b009bceb7ccd14da1691fe1ef0264",
+   "score": 0.031,
+   "pool_size": 29705,
+   "id": "i076"
+  },
+  {
+   "stratum": "B",
+   "repo": "JanDeDobbeleer/oh-my-posh",
+   "sha": "74da88f99cda6f58cbe5cd94b18f36abca60402d",
+   "score": 0.1768,
+   "pool_size": 29705,
+   "id": "i098"
+  },
+  {
+   "stratum": "B",
+   "repo": "bbatsov/prelude",
+   "sha": "8dce63f133538d55c7bb063c29a3dbd321660cdd",
+   "score": 0.7108,
+   "pool_size": 29705,
+   "id": "i090"
+  },
+  {
+   "stratum": "B",
+   "repo": "go-pg/pg",
+   "sha": "6e60d54a787aeebb9d53f446ae93f462d635a8a2",
+   "score": 0.0083,
+   "pool_size": 29705,
+   "id": "i170"
+  },
+  {
+   "stratum": "B",
+   "repo": "FLEXTool/FLEX",
+   "sha": "0de3a9d65c54533848b6721d0d66bc3fb0d740fa",
+   "score": 0.0301,
+   "pool_size": 29705,
+   "id": "i214"
+  },
+  {
+   "stratum": "B",
+   "repo": "glideapps/quicktype",
+   "sha": "176b79606b93116472819b6d86c81d5ddbdf894b",
+   "score": 0.0989,
+   "pool_size": 29705,
+   "id": "i224"
+  },
+  {
+   "stratum": "B",
+   "repo": "bleachbit/bleachbit",
+   "sha": "0c6d316b7d3e7848b1baa89159750d36e2495baf",
+   "score": 0.0569,
+   "pool_size": 29705,
+   "id": "i018"
+  },
+  {
+   "stratum": "B",
+   "repo": "stanfordnlp/dspy",
+   "sha": "8ca62a490f81ebf78f00258df28f2c9fad77f82a",
+   "score": 0.0255,
+   "pool_size": 29705,
+   "id": "i052"
+  },
+  {
+   "stratum": "B",
+   "repo": "Fincept-Corporation/FinceptTerminal",
+   "sha": "57019a4d1e50f30b00a9377927307de7f37cc34d",
+   "score": 0.0304,
+   "pool_size": 29705,
+   "id": "i179"
+  },
+  {
+   "stratum": "B",
+   "repo": "e2b-dev/fragments",
+   "sha": "e2f24a44b751c8b39e2336fe38e91eaad5363c91",
+   "score": 0.0965,
+   "pool_size": 29705,
+   "id": "i040"
+  },
+  {
+   "stratum": "B",
+   "repo": "TanStack/virtual",
+   "sha": "3a1c256b0a307cad0574e974676f3b42d93bb478",
+   "score": 0.031,
+   "pool_size": 29705,
+   "id": "i011"
+  },
+  {
+   "stratum": "B",
+   "repo": "gorhill/uBlock",
+   "sha": "64cd70664d68afff53b8a5ea84bcee8c7f799cb1",
+   "score": 0.0243,
+   "pool_size": 29705,
+   "id": "i216"
+  },
+  {
+   "stratum": "B",
+   "repo": "alibaba/rax",
+   "sha": "3eb150c48adbf17dab001164646fb5bde7f1c5c4",
+   "score": 0.027,
+   "pool_size": 29705,
+   "id": "i123"
+  },
+  {
+   "stratum": "B",
+   "repo": "technomancy/leiningen",
+   "sha": "1f53bb8d0046855f0afd41c6c2ad59fff0cc9662",
+   "score": 0.0298,
+   "pool_size": 29705,
+   "id": "i117"
+  },
+  {
+   "stratum": "C",
+   "repo": "elastic/elasticsearch",
+   "sha": "80dc0247873550bc5f84aed5912d3e80d8289275",
+   "score": 0.79,
+   "pool_size": 2200,
+   "id": "i081"
+  },
+  {
+   "stratum": "C",
+   "repo": "immutable-js/immutable-js",
+   "sha": "0355483c301dba5e215e2c3d113125a274444e38",
+   "score": 0.9872,
+   "pool_size": 2200,
+   "id": "i195"
+  },
+  {
+   "stratum": "C",
+   "repo": "clash-verge-rev/clash-verge-rev",
+   "sha": "324628dd3d6fd1c4ddc455c422e7a1cb9149b322",
+   "score": 0.4305,
+   "pool_size": 2200,
+   "id": "i135"
+  },
+  {
+   "stratum": "C",
+   "repo": "getsentry/sentry-javascript",
+   "sha": "a0c7d4029bc6f1100ea7e901e78fb5374dc308e8",
+   "score": 0.9114,
+   "pool_size": 2200,
+   "id": "i078"
+  },
+  {
+   "stratum": "C",
+   "repo": "qtile/qtile",
+   "sha": "4ca8fd2fcac3bb1f076dc4ace5615b75e9e3cd92",
+   "score": 0.9755,
+   "pool_size": 2200,
+   "id": "i120"
+  },
+  {
+   "stratum": "C",
+   "repo": "awsdocs/aws-doc-sdk-examples",
+   "sha": "de7b1ee3fae2e3cd7d81a24c17345040f76b1d75",
+   "score": 0.9696,
+   "pool_size": 2200,
+   "id": "i014"
+  },
+  {
+   "stratum": "C",
+   "repo": "ansible/awx",
+   "sha": "f506ccab459a9e8474f1771e795f289ad3d90232",
+   "score": 0.9871,
+   "pool_size": 2200,
+   "id": "i012"
+  },
+  {
+   "stratum": "C",
+   "repo": "cakephp/cakephp",
+   "sha": "be845a3a01e3271fc075e49dcb81d73b0ec169c5",
+   "score": 0.9895,
+   "pool_size": 2200,
+   "id": "i160"
+  },
+  {
+   "stratum": "C",
+   "repo": "DefinitelyTyped/DefinitelyTyped",
+   "sha": "18d1c4e0b7b846500a2d77091c978d40fc8f7447",
+   "score": 0.9873,
+   "pool_size": 2200,
+   "id": "i173"
+  },
+  {
+   "stratum": "C",
+   "repo": "ankidroid/Anki-Android",
+   "sha": "c4f0b56956f4cc568fb4b79e111cd4e315e45313",
+   "score": 0.3215,
+   "pool_size": 2200,
+   "id": "i079"
+  },
+  {
+   "stratum": "C",
+   "repo": "Cog-Creators/Red-DiscordBot",
+   "sha": "226d8d734de43e1d5ea96a528a8e480641604db1",
+   "score": 0.8527,
+   "pool_size": 2200,
+   "id": "i144"
+  },
+  {
+   "stratum": "C",
+   "repo": "NVIDIA/nccl",
+   "sha": "9ec1b126071f4c525f3017a0c0f7c791711b8760",
+   "score": 0.9691,
+   "pool_size": 2200,
+   "id": "i053"
+  },
+  {
+   "stratum": "C",
+   "repo": "obsproject/obs-studio",
+   "sha": "30b63c68490be1b0e0cb250a61c9eca1b01c9076",
+   "score": 0.9761,
+   "pool_size": 2200,
+   "id": "i010"
+  },
+  {
+   "stratum": "C",
+   "repo": "alicevision/Meshroom",
+   "sha": "9b4bd68d5aa9e5c3af5e4bfc4fe6aae06437ca88",
+   "score": 0.8994,
+   "pool_size": 2200,
+   "id": "i189"
+  },
+  {
+   "stratum": "C",
+   "repo": "lllyasviel/stable-diffusion-webui-forge",
+   "sha": "9c54b78d9dde5601e916f308d9a9d6953ec39430",
+   "score": 0.9852,
+   "pool_size": 2200,
+   "id": "i143"
+  },
+  {
+   "stratum": "C",
+   "repo": "libfuse/sshfs",
+   "sha": "d54c7ecbd618afb4df524e0d96dec7fe7cc2935d",
+   "score": 0.8011,
+   "pool_size": 2200,
+   "id": "i147"
+  },
+  {
+   "stratum": "C",
+   "repo": "questdb/questdb",
+   "sha": "ff3f706e271362f94ae90d8fb0c407903b58b23c",
+   "score": 0.9885,
+   "pool_size": 2200,
+   "id": "i155"
+  },
+  {
+   "stratum": "C",
+   "repo": "dbcli/mycli",
+   "sha": "eb4526c66f141734b806d4782968135772f39557",
+   "score": 0.7579,
+   "pool_size": 2200,
+   "id": "i137"
+  },
+  {
+   "stratum": "C",
+   "repo": "crablang/crab",
+   "sha": "f97fddab91fbf290ea5b691fe355d6f915220b6e",
+   "score": 0.7579,
+   "pool_size": 2200,
+   "id": "i196"
+  },
+  {
+   "stratum": "C",
+   "repo": "OpenMW/openmw",
+   "sha": "8df0587793a07ec556dc9cb575cd2af4204c456b",
+   "score": 0.9553,
+   "pool_size": 2200,
+   "id": "i023"
+  },
+  {
+   "stratum": "C",
+   "repo": "pytorch/vision",
+   "sha": "a335d916db0694770e8152f41e19195de3134523",
+   "score": 0.9043,
+   "pool_size": 2200,
+   "id": "i097"
+  },
+  {
+   "stratum": "C",
+   "repo": "twisted/twisted",
+   "sha": "03cabb7f55d54e2b09eefd0e03df2d440f962bc4",
+   "score": 0.93,
+   "pool_size": 2200,
+   "id": "i113"
+  },
+  {
+   "stratum": "C",
+   "repo": "valhalla/valhalla",
+   "sha": "4a691800566a97526f1ad8b05d2d49702cbeb024",
+   "score": 0.9754,
+   "pool_size": 2200,
+   "id": "i077"
+  },
+  {
+   "stratum": "C",
+   "repo": "cmderdev/cmder",
+   "sha": "d6569192fc91167f555c3eff58402ff01f1197ea",
+   "score": 0.9431,
+   "pool_size": 2200,
+   "id": "i186"
+  },
+  {
+   "stratum": "C",
+   "repo": "nix-community/home-manager",
+   "sha": "0dfec9deb275854a56c97c356c40ef72e3a2e632",
+   "score": 0.0599,
+   "pool_size": 2200,
+   "id": "i001"
+  },
+  {
+   "stratum": "C",
+   "repo": "GothenburgBitFactory/taskwarrior",
+   "sha": "93356b39c3086fdf8dd41d7357bb1c115ff69cb1",
+   "score": 0.9731,
+   "pool_size": 2200,
+   "id": "i083"
+  },
+  {
+   "stratum": "C",
+   "repo": "django/django",
+   "sha": "7119f40c9881666b6f9b5cf7df09ee1d21cc8344",
+   "score": 0.9761,
+   "pool_size": 2200,
+   "id": "i006"
+  },
+  {
+   "stratum": "C",
+   "repo": "TypeStrong/ts-node",
+   "sha": "9d05cb684fc3a6e492832100a125ea07d1cc98c5",
+   "score": 0.9874,
+   "pool_size": 2200,
+   "id": "i138"
+  },
+  {
+   "stratum": "C",
+   "repo": "shap/shap",
+   "sha": "fc8a60f9b0854279014ff668db3d84a1d11bbc7e",
+   "score": 0.9894,
+   "pool_size": 2200,
+   "id": "i064"
+  },
+  {
+   "stratum": "C",
+   "repo": "pyinfra-dev/pyinfra",
+   "sha": "2d4792eba3233c77a298d86e9638434688e3a1c5",
+   "score": 0.9875,
+   "pool_size": 2200,
+   "id": "i238"
+  },
+  {
+   "stratum": "C",
+   "repo": "unit8co/darts",
+   "sha": "3416fc7fb1986687d800ab06594c901f93879e44",
+   "score": 0.9874,
+   "pool_size": 2200,
+   "id": "i042"
+  },
+  {
+   "stratum": "C",
+   "repo": "aio-libs/aiohttp",
+   "sha": "32833c3fe081ff75c0b08ace9cc71e821a72fc5e",
+   "score": 0.8938,
+   "pool_size": 2200,
+   "id": "i235"
+  },
+  {
+   "stratum": "C",
+   "repo": "zeux/meshoptimizer",
+   "sha": "bb4aa0e1372751b74425e77c9a42f972971568bf",
+   "score": 0.9704,
+   "pool_size": 2200,
+   "id": "i036"
+  },
+  {
+   "stratum": "C",
+   "repo": "element-hq/element-web",
+   "sha": "7921a6cbf86b035d2b0c1daecb4c24beaf5a5abc",
+   "score": 0.9872,
+   "pool_size": 2200,
+   "id": "i115"
+  },
+  {
+   "stratum": "C",
+   "repo": "changesets/changesets",
+   "sha": "303cacdde85c94f2ef4d1408b401165ff25d263d",
+   "score": 0.9822,
+   "pool_size": 2200,
+   "id": "i151"
+  },
+  {
+   "stratum": "C",
+   "repo": "XAMPPRocky/tokei",
+   "sha": "f356d27ab21e0f93839da90393c0edf9225740c2",
+   "score": 0.9534,
+   "pool_size": 2200,
+   "id": "i211"
+  },
+  {
+   "stratum": "C",
+   "repo": "apache/iotdb",
+   "sha": "70fc76de8b5a032269b2d4f10b956d045b0e95ec",
+   "score": 0.9895,
+   "pool_size": 2200,
+   "id": "i205"
+  },
+  {
+   "stratum": "C",
+   "repo": "apple/foundationdb",
+   "sha": "69508b980f3cc5aabea6322f292e53b07bb27544",
+   "score": 0.5461,
+   "pool_size": 2200,
+   "id": "i007"
+  },
+  {
+   "stratum": "C",
+   "repo": "rails/rails",
+   "sha": "fda1863e1a8c120294c56482631d8254ad6125ff",
+   "score": 0.9674,
+   "pool_size": 2200,
+   "id": "i074"
+  },
+  {
+   "stratum": "C",
+   "repo": "joomla/joomla-cms",
+   "sha": "1e7527b60ec42032abe7bfb9c000bacf38f65845",
+   "score": 0.9795,
+   "pool_size": 2200,
+   "id": "i218"
+  },
+  {
+   "stratum": "C",
+   "repo": "huggingface/sentence-transformers",
+   "sha": "0db9a35d3d4b017aa79dfb7e5c6db78592d4ae23",
+   "score": 0.8918,
+   "pool_size": 2200,
+   "id": "i130"
+  },
+  {
+   "stratum": "C",
+   "repo": "ArduPilot/ardupilot",
+   "sha": "85172b56467668bee9fa0e68081027b13bc18c4a",
+   "score": 0.7597,
+   "pool_size": 2200,
+   "id": "i049"
+  },
+  {
+   "stratum": "C",
+   "repo": "rust-lang/book",
+   "sha": "3a30e4c1fbe641afc066b3af9eb01dcdf5ed8b24",
+   "score": 0.9844,
+   "pool_size": 2200,
+   "id": "i008"
+  },
+  {
+   "stratum": "C",
+   "repo": "django-oscar/django-oscar",
+   "sha": "c9af48338d37f4536c1bdcc6d3a6395bf6aacedc",
+   "score": 0.9893,
+   "pool_size": 2200,
+   "id": "i213"
+  },
+  {
+   "stratum": "C",
+   "repo": "PostgresApp/PostgresApp",
+   "sha": "a3662502047d49c0f98d3eedfc98b833b1c343db",
+   "score": 0.967,
+   "pool_size": 2200,
+   "id": "i145"
+  },
+  {
+   "stratum": "C",
+   "repo": "docling-project/docling",
+   "sha": "83d5de095cb30846a0df5336117b6213f2c5b335",
+   "score": 0.9173,
+   "pool_size": 2200,
+   "id": "i051"
+  },
+  {
+   "stratum": "C",
+   "repo": "OSGeo/gdal",
+   "sha": "bec1a77ff2836495135b4a42454e8899e81eab72",
+   "score": 0.8814,
+   "pool_size": 2200,
+   "id": "i127"
+  },
+  {
+   "stratum": "C",
+   "repo": "quantumlib/Cirq",
+   "sha": "032720579c4663ef5942f9c093f13607e455272a",
+   "score": 0.9722,
+   "pool_size": 2200,
+   "id": "i110"
+  },
+  {
+   "stratum": "C",
+   "repo": "MaartenGr/BERTopic",
+   "sha": "6ed123ecc4aec9da26bd48748df670cd5b42b3cd",
+   "score": 0.9589,
+   "pool_size": 2200,
+   "id": "i062"
+  },
+  {
+   "stratum": "C",
+   "repo": "matomo-org/matomo",
+   "sha": "1d0691ca25da156e4ea3fa2a9eed9be55c9dcdf2",
+   "score": 0.9423,
+   "pool_size": 2200,
+   "id": "i148"
+  },
+  {
+   "stratum": "D",
+   "repo": "MaartenGr/BERTopic",
+   "sha": "adf1bdc7fc843460f2d50373bd28b5b717a0f9bc",
+   "score": 0.9734,
+   "pool_size": 628,
+   "id": "i210"
+  },
+  {
+   "stratum": "D",
+   "repo": "discordjs/discord.js",
+   "sha": "bda72c60fa8e2008535c85fe42b3ce06f9c91dc1",
+   "score": 0.9628,
+   "pool_size": 628,
+   "id": "i047"
+  },
+  {
+   "stratum": "D",
+   "repo": "dahlbyk/posh-git",
+   "sha": "cf1b9bca536fe10c4e694382c51ff3d809b8fc4e",
+   "score": 0.9095,
+   "pool_size": 628,
+   "id": "i095"
+  },
+  {
+   "stratum": "D",
+   "repo": "obsproject/obs-studio",
+   "sha": "c13357ff91ede253346edd78d1047ffa8eefad00",
+   "score": 0.91,
+   "pool_size": 628,
+   "id": "i217"
+  },
+  {
+   "stratum": "D",
+   "repo": "quantumlib/Cirq",
+   "sha": "1c4f56cc5da7f93c50a90026e9fdfe2a7cb3db7f",
+   "score": 0.9439,
+   "pool_size": 628,
+   "id": "i031"
+  },
+  {
+   "stratum": "D",
+   "repo": "huggingface/sentence-transformers",
+   "sha": "3286d0ffee0441ee2228cbe2c47c56509b0de670",
+   "score": 0.9296,
+   "pool_size": 628,
+   "id": "i184"
+  },
+  {
+   "stratum": "D",
+   "repo": "changesets/changesets",
+   "sha": "068d933eee9abae2d6075030ac41aaa5d3677403",
+   "score": 0.9112,
+   "pool_size": 628,
+   "id": "i000"
+  },
+  {
+   "stratum": "D",
+   "repo": "highlightjs/highlight.js",
+   "sha": "7411e2edc9affc63bdfe39815d4f432e07714d87",
+   "score": 0.9608,
+   "pool_size": 628,
+   "id": "i033"
+  },
+  {
+   "stratum": "D",
+   "repo": "ray-project/ray",
+   "sha": "7a3be2277c1da679b1c1855839b05305079bdbae",
+   "score": 0.9566,
+   "pool_size": 628,
+   "id": "i149"
+  },
+  {
+   "stratum": "D",
+   "repo": "dotnet/aspnetcore",
+   "sha": "e3404f486a7703401d093a834eef5c8f9be26f4c",
+   "score": 0.9634,
+   "pool_size": 628,
+   "id": "i102"
+  },
+  {
+   "stratum": "D",
+   "repo": "dbcli/mycli",
+   "sha": "a9af5d41a4b0e079776a5baf7c214196dbfc57a3",
+   "score": 0.9485,
+   "pool_size": 628,
+   "id": "i020"
+  },
+  {
+   "stratum": "D",
+   "repo": "bentoml/OpenLLM",
+   "sha": "126e6c9d63913cb7b51b8abba2e0d8be202f5c04",
+   "score": 0.9362,
+   "pool_size": 628,
+   "id": "i084"
+  },
+  {
+   "stratum": "D",
+   "repo": "pytest-dev/pytest",
+   "sha": "f295b0267d14017c95144ed191fbc8ba75aeb789",
+   "score": 0.9729,
+   "pool_size": 628,
+   "id": "i206"
+  },
+  {
+   "stratum": "D",
+   "repo": "wandb/wandb",
+   "sha": "9b861c8ef7feca4ceceade6fa7a044cf0f0fc3f9",
+   "score": 0.9165,
+   "pool_size": 628,
+   "id": "i132"
+  },
+  {
+   "stratum": "D",
+   "repo": "lllyasviel/stable-diffusion-webui-forge",
+   "sha": "070b034cd5b49eb5056a18b43f88aa223fec9e0b",
+   "score": 0.8981,
+   "pool_size": 628,
+   "id": "i059"
+  },
+  {
+   "stratum": "D",
+   "repo": "getsentry/sentry-javascript",
+   "sha": "ba647cc7664169ee8d02fe4e3b29f9c3e3a4aee6",
+   "score": 0.9857,
+   "pool_size": 628,
+   "id": "i103"
+  },
+  {
+   "stratum": "D",
+   "repo": "ankidroid/Anki-Android",
+   "sha": "b50da47cb635ac0acb5c9cbf0a6ab4cc7c00d1f7",
+   "score": 0.9239,
+   "pool_size": 628,
+   "id": "i108"
+  },
+  {
+   "stratum": "D",
+   "repo": "coder/coder",
+   "sha": "a854b4221596e0ae707a187f13217d01043441c0",
+   "score": 0.965,
+   "pool_size": 628,
+   "id": "i016"
+  },
+  {
+   "stratum": "D",
+   "repo": "electron/forge",
+   "sha": "eed415b548f86fec47fe7eca1924e1bdff2093f2",
+   "score": 0.9511,
+   "pool_size": 628,
+   "id": "i075"
+  },
+  {
+   "stratum": "D",
+   "repo": "django/django",
+   "sha": "35319bf12ccefe1911588493484160aa49208f89",
+   "score": 0.9168,
+   "pool_size": 628,
+   "id": "i142"
+  },
+  {
+   "stratum": "D",
+   "repo": "n8n-io/n8n",
+   "sha": "11617616cd0645e7903f90b675961b405a02b192",
+   "score": 0.987,
+   "pool_size": 628,
+   "id": "i133"
+  },
+  {
+   "stratum": "D",
+   "repo": "cakephp/cakephp",
+   "sha": "192812ee7f94bd3bce6fa34112715702b8054d9c",
+   "score": 0.9559,
+   "pool_size": 628,
+   "id": "i154"
+  },
+  {
+   "stratum": "D",
+   "repo": "rabbitmq/rabbitmq-server",
+   "sha": "4d019b5fc64e7643b76d691fdc084633a5bd4b58",
+   "score": 0.9338,
+   "pool_size": 628,
+   "id": "i176"
+  },
+  {
+   "stratum": "D",
+   "repo": "PostgresApp/PostgresApp",
+   "sha": "fc6c70ea6dd5a31b33c59ccb1da5b47cbcbfaf8d",
+   "score": 0.9444,
+   "pool_size": 628,
+   "id": "i185"
+  },
+  {
+   "stratum": "D",
+   "repo": "lightgbm-org/LightGBM",
+   "sha": "181616748bf4a27aa7b9ec7ae340f6eadbc1b78e",
+   "score": 0.9277,
+   "pool_size": 628,
+   "id": "i116"
+  },
+  {
+   "stratum": "D",
+   "repo": "pbek/QOwnNotes",
+   "sha": "3767f9a049422432167b94832eae29ba3129cb5f",
+   "score": 0.946,
+   "pool_size": 628,
+   "id": "i106"
+  },
+  {
+   "stratum": "D",
+   "repo": "TypeStrong/ts-node",
+   "sha": "27f9bf6694260de676bdd353740431985419f488",
+   "score": 0.9806,
+   "pool_size": 628,
+   "id": "i055"
+  },
+  {
+   "stratum": "D",
+   "repo": "fonttools/fonttools",
+   "sha": "dbe20b7217d4a091bcf2042183f6c360a38fef9b",
+   "score": 0.9087,
+   "pool_size": 628,
+   "id": "i167"
+  },
+  {
+   "stratum": "D",
+   "repo": "ZoneMinder/zoneminder",
+   "sha": "3227599e01946a85c1c4c80666f42cc53bc9c7b2",
+   "score": 0.912,
+   "pool_size": 628,
+   "id": "i066"
+  },
+  {
+   "stratum": "D",
+   "repo": "gristlabs/grist-core",
+   "sha": "9e4d8024052154a1b4dcbe1fafb16037063a6bda",
+   "score": 0.8996,
+   "pool_size": 628,
+   "id": "i021"
+  },
+  {
+   "stratum": "D",
+   "repo": "enso-org/enso",
+   "sha": "1a569223aaf13e8c3ca40cd03df3afa227fea625",
+   "score": 0.9385,
+   "pool_size": 628,
+   "id": "i044"
+  },
+  {
+   "stratum": "D",
+   "repo": "Stirling-Tools/Stirling-PDF",
+   "sha": "8ab060a4be23ceff951439bbb865941dd3963b2c",
+   "score": 0.9889,
+   "pool_size": 628,
+   "id": "i107"
+  },
+  {
+   "stratum": "D",
+   "repo": "matomo-org/matomo",
+   "sha": "0c7b0feb58a49717f5fa7cb0139000bda296d02e",
+   "score": 0.9338,
+   "pool_size": 628,
+   "id": "i124"
+  },
+  {
+   "stratum": "D",
+   "repo": "WebAssembly/wabt",
+   "sha": "8bde9d740d952c8bfa2c8c304f53ec96ba4eb598",
+   "score": 0.9197,
+   "pool_size": 628,
+   "id": "i128"
+  },
+  {
+   "stratum": "D",
+   "repo": "nix-community/home-manager",
+   "sha": "1de492f6f8e9937c822333739c5d5b20d93bf49f",
+   "score": 0.9578,
+   "pool_size": 628,
+   "id": "i174"
+  },
+  {
+   "stratum": "D",
+   "repo": "NixOS/nix",
+   "sha": "dcdb254281faf6466de2949a699f3718cfb90a3b",
+   "score": 0.928,
+   "pool_size": 628,
+   "id": "i177"
+  },
+  {
+   "stratum": "D",
+   "repo": "EsotericSoftware/spine-runtimes",
+   "sha": "7f864d6bc5181b98ee04f1e93bdd898968dd7541",
+   "score": 0.9348,
+   "pool_size": 628,
+   "id": "i086"
+  },
+  {
+   "stratum": "D",
+   "repo": "qtile/qtile",
+   "sha": "a3271a302a29f36d66996e2335d20b8058519918",
+   "score": 0.9016,
+   "pool_size": 628,
+   "id": "i030"
+  },
+  {
+   "stratum": "D",
+   "repo": "guardian/frontend",
+   "sha": "cbd3515ef191af69f97c20b445d39e1492fe09f5",
+   "score": 0.9205,
+   "pool_size": 628,
+   "id": "i187"
+  },
+  {
+   "stratum": "D",
+   "repo": "frappe/erpnext",
+   "sha": "fed9816213f2237590e04ee6f22ff6c0beb1bedb",
+   "score": 0.9338,
+   "pool_size": 628,
+   "id": "i175"
+  },
+  {
+   "stratum": "D",
+   "repo": "statelyai/xstate",
+   "sha": "3449c2c2d6729d3a90855d3dd53273d3a8cf6743",
+   "score": 0.9198,
+   "pool_size": 628,
+   "id": "i190"
+  },
+  {
+   "stratum": "D",
+   "repo": "clash-verge-rev/clash-verge-rev",
+   "sha": "a574ced4288c967d55cdeb65c956ab500e9936f7",
+   "score": 0.9885,
+   "pool_size": 628,
+   "id": "i057"
+  },
+  {
+   "stratum": "D",
+   "repo": "timescale/timescaledb",
+   "sha": "4694c7d7986f9c6f2d61201c94273e980f45f224",
+   "score": 0.9021,
+   "pool_size": 628,
+   "id": "i034"
+  },
+  {
+   "stratum": "D",
+   "repo": "triton-lang/triton",
+   "sha": "d527c3f47b395eb886c0d9980b458d9d1735da01",
+   "score": 0.9261,
+   "pool_size": 628,
+   "id": "i101"
+  },
+  {
+   "stratum": "D",
+   "repo": "WebAssembly/binaryen",
+   "sha": "b6668d8ca5b08bdf69f057ecdc6ad8a588429761",
+   "score": 0.966,
+   "pool_size": 628,
+   "id": "i221"
+  },
+  {
+   "stratum": "D",
+   "repo": "mui/material-ui",
+   "sha": "6a48ed138c8969057ad96e7d57e682367b628e39",
+   "score": 0.9252,
+   "pool_size": 628,
+   "id": "i080"
+  },
+  {
+   "stratum": "D",
+   "repo": "Bogdanp/dramatiq",
+   "sha": "92309ee4977f7d96b7961534dbde28a3b0d779a1",
+   "score": 0.9532,
+   "pool_size": 628,
+   "id": "i225"
+  },
+  {
+   "stratum": "D",
+   "repo": "OctoPrint/OctoPrint",
+   "sha": "621dabb53727ce4f1b836a4b33700223dfe261c9",
+   "score": 0.9367,
+   "pool_size": 628,
+   "id": "i091"
+  },
+  {
+   "stratum": "D",
+   "repo": "django-oscar/django-oscar",
+   "sha": "17d163936e62eb64eaee84ef2957dd4cd940bd5c",
+   "score": 0.9165,
+   "pool_size": 628,
+   "id": "i202"
+  },
+  {
+   "stratum": "D",
+   "repo": "akka/akka-core",
+   "sha": "60497f6561f48cc2de56781028f55851b44ac573",
+   "score": 0.8995,
+   "pool_size": 628,
+   "id": "i048"
+  }
+ ]
+}

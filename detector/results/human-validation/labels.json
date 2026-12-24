@@ -1,0 +1,1805 @@
+{
+ "rater": "emrecan",
+ "items": 264,
+ "answers": [
+  {
+   "id": "i000",
+   "repo": "changesets/changesets",
+   "sha": "068d933eee9abae2d6075030ac41aaa5d3677403",
+   "label": "not"
+  },
+  {
+   "id": "i001",
+   "repo": "nix-community/home-manager",
+   "sha": "0dfec9deb275854a56c97c356c40ef72e3a2e632",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i002",
+   "repo": "jordansissel/fpm",
+   "sha": "5b942f27106eb8965460c6835eacf5026d0abbca",
+   "label": "not"
+  },
+  {
+   "id": "i003",
+   "repo": "crmeb/CRMEB",
+   "sha": "78c3b71524afdecffddcb01c04a99dc947eed68f",
+   "label": "not"
+  },
+  {
+   "id": "i004",
+   "repo": "zhaoxin94/awesome-domain-adaptation",
+   "sha": "9dea81c7d9d60b3282ccf86d6e30db064ab16855",
+   "label": "not"
+  },
+  {
+   "id": "i005",
+   "repo": "bharathgs/Awesome-pytorch-list",
+   "sha": "2583bcab888aa7be0f5a6722a862d5324a7af74e",
+   "label": "not"
+  },
+  {
+   "id": "i006",
+   "repo": "django/django",
+   "sha": "7119f40c9881666b6f9b5cf7df09ee1d21cc8344",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i007",
+   "repo": "apple/foundationdb",
+   "sha": "69508b980f3cc5aabea6322f292e53b07bb27544",
+   "label": "mechanical",
+   "category": "lint",
+   "note": "Yalnızca yorum metni düzeltmesi"
+  },
+  {
+   "id": "i008",
+   "repo": "rust-lang/book",
+   "sha": "3a30e4c1fbe641afc066b3af9eb01dcdf5ed8b24",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i009",
+   "repo": "transloadit/uppy",
+   "sha": "5630f7dc07401b5a4f5d0c6a2ac8e97a715d61f7",
+   "label": "mixed",
+   "category": "lint"
+  },
+  {
+   "id": "i010",
+   "repo": "obsproject/obs-studio",
+   "sha": "30b63c68490be1b0e0cb250a61c9eca1b01c9076",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i011",
+   "repo": "TanStack/virtual",
+   "sha": "3a1c256b0a307cad0574e974676f3b42d93bb478",
+   "label": "not"
+  },
+  {
+   "id": "i012",
+   "repo": "ansible/awx",
+   "sha": "f506ccab459a9e8474f1771e795f289ad3d90232",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i013",
+   "repo": "drawrowfly/tiktok-scraper",
+   "sha": "2fb67f18a0e8b728978241fde6fd2b27eaa07321",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i014",
+   "repo": "awsdocs/aws-doc-sdk-examples",
+   "sha": "de7b1ee3fae2e3cd7d81a24c17345040f76b1d75",
+   "label": "mechanical",
+   "category": "header"
+  },
+  {
+   "id": "i015",
+   "repo": "mathjax/MathJax",
+   "sha": "b1a7162f367d40fcd0bb2f45b3e7317f5654f8a7",
+   "label": "not"
+  },
+  {
+   "id": "i016",
+   "repo": "coder/coder",
+   "sha": "a854b4221596e0ae707a187f13217d01043441c0",
+   "label": "mixed",
+   "category": "lint"
+  },
+  {
+   "id": "i017",
+   "repo": "thephpleague/flysystem",
+   "sha": "6b81890fd8600da53af5b1f3cefd8410f76f3aba",
+   "label": "not"
+  },
+  {
+   "id": "i018",
+   "repo": "bleachbit/bleachbit",
+   "sha": "0c6d316b7d3e7848b1baa89159750d36e2495baf",
+   "label": "mixed",
+   "category": "move"
+  },
+  {
+   "id": "i019",
+   "repo": "ibireme/YYKit",
+   "sha": "4e64b2d0b67fc3044bfed407c47f9125171e41dc",
+   "label": "mechanical",
+   "category": "move"
+  },
+  {
+   "id": "i020",
+   "repo": "dbcli/mycli",
+   "sha": "a9af5d41a4b0e079776a5baf7c214196dbfc57a3",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i021",
+   "repo": "gristlabs/grist-core",
+   "sha": "9e4d8024052154a1b4dcbe1fafb16037063a6bda",
+   "label": "not"
+  },
+  {
+   "id": "i022",
+   "repo": "BishopFox/sliver",
+   "sha": "e89280d64a09a7a6f8879d2540a709d53290f116",
+   "label": "not"
+  },
+  {
+   "id": "i023",
+   "repo": "OpenMW/openmw",
+   "sha": "8df0587793a07ec556dc9cb575cd2af4204c456b",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i024",
+   "repo": "clap-rs/clap",
+   "sha": "d0abb378b08fcf6a93a25c53cb5b8bfcf1de56ed",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i025",
+   "repo": "huggingface/pytorch-image-models",
+   "sha": "0df212b369a5385b16dfe513d5143a7311ea1ddc",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i026",
+   "repo": "UnigramDev/Unigram",
+   "sha": "ea1d1f4a04c879480af60b302a0a69298af2975d",
+   "label": "mechanical",
+   "category": "header"
+  },
+  {
+   "id": "i027",
+   "repo": "requarks/wiki",
+   "sha": "5ba36ee421a1ec1bc95b72e76b7185672355899b",
+   "label": "mixed",
+   "category": "lint"
+  },
+  {
+   "id": "i028",
+   "repo": "addyosmani/backbone-fundamentals",
+   "sha": "f78c4510e5385dc6e1849559b00a1563bbc6d75c",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i029",
+   "repo": "amejiarosario/dsa.js-data-structures-algorithms-javascript",
+   "sha": "f592ff87a0a1424cd3062b5f8b0295bb99dc1786",
+   "label": "not"
+  },
+  {
+   "id": "i030",
+   "repo": "qtile/qtile",
+   "sha": "a3271a302a29f36d66996e2335d20b8058519918",
+   "label": "mixed",
+   "category": "lint",
+   "note": "Optional[X] yerine X | None; _keymaps anahtarına variant eklenmesi davranışı değiştiriyor"
+  },
+  {
+   "id": "i031",
+   "repo": "quantumlib/Cirq",
+   "sha": "1c4f56cc5da7f93c50a90026e9fdfe2a7cb3db7f",
+   "label": "mixed",
+   "category": "lint"
+  },
+  {
+   "id": "i032",
+   "repo": "jordansissel/fpm",
+   "sha": "42f2660a5828191140e198bac3e65580996c6817",
+   "label": "not"
+  },
+  {
+   "id": "i033",
+   "repo": "highlightjs/highlight.js",
+   "sha": "7411e2edc9affc63bdfe39815d4f432e07714d87",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i034",
+   "repo": "timescale/timescaledb",
+   "sha": "4694c7d7986f9c6f2d61201c94273e980f45f224",
+   "label": "not"
+  },
+  {
+   "id": "i035",
+   "repo": "vuejs/awesome-vue",
+   "sha": "63ecaf71f13c1595cd87a9d4aecb84473595ae16",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i036",
+   "repo": "zeux/meshoptimizer",
+   "sha": "bb4aa0e1372751b74425e77c9a42f972971568bf",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i037",
+   "repo": "gpuweb/gpuweb",
+   "sha": "5cdf01f264ac12020c404294e987b2d57325c78b",
+   "label": "not"
+  },
+  {
+   "id": "i038",
+   "repo": "burrowers/garble",
+   "sha": "87ebebb520af0cc1fbb0978025a416aa8c5a2300",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i039",
+   "repo": "ethz-asl/kalibr",
+   "sha": "f36b58b4a4e4ef591f82e0b76c1bbc4b02ba9551",
+   "label": "mechanical",
+   "category": "other",
+   "note": "2to3 ile otomatik Python 3 dönüşümü"
+  },
+  {
+   "id": "i040",
+   "repo": "e2b-dev/fragments",
+   "sha": "e2f24a44b751c8b39e2336fe38e91eaad5363c91",
+   "label": "not"
+  },
+  {
+   "id": "i041",
+   "repo": "stanfordnlp/dspy",
+   "sha": "5d9e448fda2d826a8e26bc490feffffce79fc7b8",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i042",
+   "repo": "unit8co/darts",
+   "sha": "3416fc7fb1986687d800ab06594c901f93879e44",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i043",
+   "repo": "PBH-BTN/PeerBanHelper",
+   "sha": "38db3c73eb8674849bb76ab30643b8896d08b7d5",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i044",
+   "repo": "enso-org/enso",
+   "sha": "1a569223aaf13e8c3ca40cd03df3afa227fea625",
+   "label": "not"
+  },
+  {
+   "id": "i045",
+   "repo": "antoniaci/blackbird",
+   "sha": "0afed42fa4a7ee64f8d65d0fbf4534f88cf64beb",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i046",
+   "repo": "d2lang/d2",
+   "sha": "2cea6ba7f00307a5590fa8706be3c185d957881c",
+   "label": "not"
+  },
+  {
+   "id": "i047",
+   "repo": "discordjs/discord.js",
+   "sha": "bda72c60fa8e2008535c85fe42b3ce06f9c91dc1",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i048",
+   "repo": "akka/akka-core",
+   "sha": "60497f6561f48cc2de56781028f55851b44ac573",
+   "label": "not"
+  },
+  {
+   "id": "i049",
+   "repo": "ArduPilot/ardupilot",
+   "sha": "85172b56467668bee9fa0e68081027b13bc18c4a",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i050",
+   "repo": "logto-io/logto",
+   "sha": "adbed8e47da729897a2fab4c2eeaeaaf66d1f929",
+   "label": "not"
+  },
+  {
+   "id": "i051",
+   "repo": "docling-project/docling",
+   "sha": "83d5de095cb30846a0df5336117b6213f2c5b335",
+   "label": "mechanical",
+   "category": "header"
+  },
+  {
+   "id": "i052",
+   "repo": "stanfordnlp/dspy",
+   "sha": "8ca62a490f81ebf78f00258df28f2c9fad77f82a",
+   "label": "not"
+  },
+  {
+   "id": "i053",
+   "repo": "NVIDIA/nccl",
+   "sha": "9ec1b126071f4c525f3017a0c0f7c791711b8760",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i054",
+   "repo": "modelcontextprotocol/go-sdk",
+   "sha": "619bc41581e699bf64ad13ec334fadd2fbc327a0",
+   "label": "not"
+  },
+  {
+   "id": "i055",
+   "repo": "TypeStrong/ts-node",
+   "sha": "27f9bf6694260de676bdd353740431985419f488",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i056",
+   "repo": "racket/racket",
+   "sha": "00ada47764330139e75cbb792a2aa71311745885",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i057",
+   "repo": "clash-verge-rev/clash-verge-rev",
+   "sha": "a574ced4288c967d55cdeb65c956ab500e9936f7",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i058",
+   "repo": "kanidm/kanidm",
+   "sha": "7964f55d59213abbe1ec18a492f0abd4ed2a173b",
+   "label": "not"
+  },
+  {
+   "id": "i059",
+   "repo": "lllyasviel/stable-diffusion-webui-forge",
+   "sha": "070b034cd5b49eb5056a18b43f88aa223fec9e0b",
+   "label": "not"
+  },
+  {
+   "id": "i060",
+   "repo": "alacritty/alacritty",
+   "sha": "12afbd007db8a8995617b3e7ebda3840860bbadc",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i061",
+   "repo": "Tencent/MMKV",
+   "sha": "1e561656cd8fcc94cda4ec5953a3c4b1616aadbb",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i062",
+   "repo": "MaartenGr/BERTopic",
+   "sha": "6ed123ecc4aec9da26bd48748df670cd5b42b3cd",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i063",
+   "repo": "ethz-asl/kalibr",
+   "sha": "004fc9cb742cca5fe916407e1248ee83d9ec5c63",
+   "label": "not"
+  },
+  {
+   "id": "i064",
+   "repo": "shap/shap",
+   "sha": "fc8a60f9b0854279014ff668db3d84a1d11bbc7e",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i065",
+   "repo": "bytedance/flowgram.ai",
+   "sha": "676e2202eb82d67366bad0fa66fb99ebe97b2554",
+   "label": "not"
+  },
+  {
+   "id": "i066",
+   "repo": "ZoneMinder/zoneminder",
+   "sha": "3227599e01946a85c1c4c80666f42cc53bc9c7b2",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i067",
+   "repo": "glideapps/quicktype",
+   "sha": "7599c476f860ff6a60dca93e3cebfeed84dbdf75",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i068",
+   "repo": "TanStack/virtual",
+   "sha": "eebc3e7b940008d290139270ce3c89ab8dcd0216",
+   "label": "mechanical",
+   "category": "other",
+   "note": "Kullanımdan kalkan faker API çağrılarının toplu değişimi"
+  },
+  {
+   "id": "i069",
+   "repo": "ml-explore/mlx-examples",
+   "sha": "1900564f59c6592570828e2582566017360b49d9",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i070",
+   "repo": "skim-rs/skim",
+   "sha": "95f09a455ad2551aefa7398cb273fa8002a9d317",
+   "label": "not"
+  },
+  {
+   "id": "i071",
+   "repo": "PBH-BTN/PeerBanHelper",
+   "sha": "2c572c22bd56f30801d5293ff4ddb54515b11962",
+   "label": "not"
+  },
+  {
+   "id": "i072",
+   "repo": "e2b-dev/fragments",
+   "sha": "3c4c22cc813ad1134024f283d5855356ad2e3b91",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i073",
+   "repo": "JunkFood02/Seal",
+   "sha": "33b6922eb35d7152f3a78c9ef3f87c1231fb4919",
+   "label": "mechanical",
+   "category": "lint",
+   "note": "Math.* çağrıları kotlin.math karşılıklarına çevrilmiş"
+  },
+  {
+   "id": "i074",
+   "repo": "rails/rails",
+   "sha": "fda1863e1a8c120294c56482631d8254ad6125ff",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i075",
+   "repo": "electron/forge",
+   "sha": "eed415b548f86fec47fe7eca1924e1bdff2093f2",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i076",
+   "repo": "Hacker0x01/react-datepicker",
+   "sha": "d31214d1458b009bceb7ccd14da1691fe1ef0264",
+   "label": "not"
+  },
+  {
+   "id": "i077",
+   "repo": "valhalla/valhalla",
+   "sha": "4a691800566a97526f1ad8b05d2d49702cbeb024",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i078",
+   "repo": "getsentry/sentry-javascript",
+   "sha": "a0c7d4029bc6f1100ea7e901e78fb5374dc308e8",
+   "label": "mixed",
+   "category": "lint"
+  },
+  {
+   "id": "i079",
+   "repo": "ankidroid/Anki-Android",
+   "sha": "c4f0b56956f4cc568fb4b79e111cd4e315e45313",
+   "label": "not"
+  },
+  {
+   "id": "i080",
+   "repo": "mui/material-ui",
+   "sha": "6a48ed138c8969057ad96e7d57e682367b628e39",
+   "label": "not"
+  },
+  {
+   "id": "i081",
+   "repo": "elastic/elasticsearch",
+   "sha": "80dc0247873550bc5f84aed5912d3e80d8289275",
+   "label": "not"
+  },
+  {
+   "id": "i082",
+   "repo": "filhodanuvem/gitql",
+   "sha": "7f4dc1371bb48ac9b1f4737ae6a9f57294140312",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i083",
+   "repo": "GothenburgBitFactory/taskwarrior",
+   "sha": "93356b39c3086fdf8dd41d7357bb1c115ff69cb1",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i084",
+   "repo": "bentoml/OpenLLM",
+   "sha": "126e6c9d63913cb7b51b8abba2e0d8be202f5c04",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i085",
+   "repo": "logto-io/logto",
+   "sha": "e1de6c0a20803717c94e283f83a180c015f04a49",
+   "label": "not"
+  },
+  {
+   "id": "i086",
+   "repo": "EsotericSoftware/spine-runtimes",
+   "sha": "7f864d6bc5181b98ee04f1e93bdd898968dd7541",
+   "label": "mixed",
+   "category": "format",
+   "note": "Satır sonu dönüşümü baskın; 9 satırlık gerçek davranış değişikliği var"
+  },
+  {
+   "id": "i087",
+   "repo": "Baekalfen/PyBoy",
+   "sha": "789adfe284e55b202cf04c1b145296dd00b65c9c",
+   "label": "mixed",
+   "category": "format"
+  },
+  {
+   "id": "i088",
+   "repo": "hypit-ai/hypit",
+   "sha": "5d257c5a50291398d2bca34afb93c22f1ab5c295",
+   "label": "not"
+  },
+  {
+   "id": "i089",
+   "repo": "mgechev/javascript-algorithms",
+   "sha": "50663769a7481ca082b3310bc9323d230b87edae",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i090",
+   "repo": "bbatsov/prelude",
+   "sha": "8dce63f133538d55c7bb063c29a3dbd321660cdd",
+   "label": "not"
+  },
+  {
+   "id": "i091",
+   "repo": "OctoPrint/OctoPrint",
+   "sha": "621dabb53727ce4f1b836a4b33700223dfe261c9",
+   "label": "not"
+  },
+  {
+   "id": "i092",
+   "repo": "AssetRipper/AssetRipper",
+   "sha": "dabd4fd5f8775f7b07dd406ecb8e51d12311e616",
+   "label": "not"
+  },
+  {
+   "id": "i093",
+   "repo": "gka/chroma.js",
+   "sha": "97cc4223f4278aabc3fe99275305a759b1cbdaae",
+   "label": "mixed",
+   "category": "move"
+  },
+  {
+   "id": "i094",
+   "repo": "wulkano/Kap",
+   "sha": "7d1dd193d1bdab20f1248009c62555140575af08",
+   "label": "not"
+  },
+  {
+   "id": "i095",
+   "repo": "dahlbyk/posh-git",
+   "sha": "cf1b9bca536fe10c4e694382c51ff3d809b8fc4e",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i096",
+   "repo": "transitive-bullshit/nextjs-notion-starter-kit",
+   "sha": "3a229e357c671d95df6ef7aa3d87f253eecfdb5a",
+   "label": "mechanical",
+   "category": "other",
+   "note": "İçe aktarma yollarının toplu olarak @/ takma adına çevrilmesi ve gerekli tsconfig satırları"
+  },
+  {
+   "id": "i097",
+   "repo": "pytorch/vision",
+   "sha": "a335d916db0694770e8152f41e19195de3134523",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i098",
+   "repo": "JanDeDobbeleer/oh-my-posh",
+   "sha": "74da88f99cda6f58cbe5cd94b18f36abca60402d",
+   "label": "not"
+  },
+  {
+   "id": "i099",
+   "repo": "spotDL/spotify-downloader",
+   "sha": "9d558752d7f7109dc49e586fa20bc21d3d3065c1",
+   "label": "not",
+   "note": "Python girintisi for-else yapısını if-else yapıyor, davranış değişiyor"
+  },
+  {
+   "id": "i100",
+   "repo": "pppscn/SmsForwarder",
+   "sha": "9d75554df076904d45b7403fa1b7e13624cda734",
+   "label": "mixed",
+   "category": "format",
+   "note": "Satır sonu dönüşümü baskın; 12 satırda boş değer koruması eklenmiş"
+  },
+  {
+   "id": "i101",
+   "repo": "triton-lang/triton",
+   "sha": "d527c3f47b395eb886c0d9980b458d9d1735da01",
+   "label": "not"
+  },
+  {
+   "id": "i102",
+   "repo": "dotnet/aspnetcore",
+   "sha": "e3404f486a7703401d093a834eef5c8f9be26f4c",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i103",
+   "repo": "getsentry/sentry-javascript",
+   "sha": "ba647cc7664169ee8d02fe4e3b29f9c3e3a4aee6",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i104",
+   "repo": "egoist/tsup",
+   "sha": "b537d3726981e36f93b85874fb5a990875f83e77",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i105",
+   "repo": "bleachbit/bleachbit",
+   "sha": "4b715f320e13c70bf0d45e4402915b0189b68024",
+   "label": "not"
+  },
+  {
+   "id": "i106",
+   "repo": "pbek/QOwnNotes",
+   "sha": "3767f9a049422432167b94832eae29ba3129cb5f",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i107",
+   "repo": "Stirling-Tools/Stirling-PDF",
+   "sha": "8ab060a4be23ceff951439bbb865941dd3963b2c",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i108",
+   "repo": "ankidroid/Anki-Android",
+   "sha": "b50da47cb635ac0acb5c9cbf0a6ab4cc7c00d1f7",
+   "label": "not"
+  },
+  {
+   "id": "i109",
+   "repo": "rasbt/LLMs-from-scratch",
+   "sha": "c745ded43dfddd13540bcfdc287eba20da920df2",
+   "label": "mixed",
+   "category": "format"
+  },
+  {
+   "id": "i110",
+   "repo": "quantumlib/Cirq",
+   "sha": "032720579c4663ef5942f9c093f13607e455272a",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i111",
+   "repo": "hypit-ai/hypit",
+   "sha": "02c2b162caa58900683b8fac8caac41762fb63af",
+   "label": "mixed",
+   "category": "format"
+  },
+  {
+   "id": "i112",
+   "repo": "nmslib/hnswlib",
+   "sha": "f069830cc1f962d1b05af9f6a9ed9978cd09c933",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i113",
+   "repo": "twisted/twisted",
+   "sha": "03cabb7f55d54e2b09eefd0e03df2d440f962bc4",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i114",
+   "repo": "vuejs/vuepress",
+   "sha": "f7a78b4f38e79a6fe4e55b2e37c1b0caa298fc52",
+   "label": "not"
+  },
+  {
+   "id": "i115",
+   "repo": "element-hq/element-web",
+   "sha": "7921a6cbf86b035d2b0c1daecb4c24beaf5a5abc",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i116",
+   "repo": "lightgbm-org/LightGBM",
+   "sha": "181616748bf4a27aa7b9ec7ae340f6eadbc1b78e",
+   "label": "not"
+  },
+  {
+   "id": "i117",
+   "repo": "technomancy/leiningen",
+   "sha": "1f53bb8d0046855f0afd41c6c2ad59fff0cc9662",
+   "label": "not"
+  },
+  {
+   "id": "i118",
+   "repo": "FLEXTool/FLEX",
+   "sha": "795cff68fd25fe790bf43d824664ce4dc876f2ae",
+   "label": "mixed",
+   "category": "format"
+  },
+  {
+   "id": "i119",
+   "repo": "InternLM/lmdeploy",
+   "sha": "208b6841d3942b1cf1f120c1caa803a760411897",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i120",
+   "repo": "qtile/qtile",
+   "sha": "4ca8fd2fcac3bb1f076dc4ace5615b75e9e3cd92",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i121",
+   "repo": "cocos2d/cocos2d-x",
+   "sha": "11bbeb4a30106a16dc876f261a01101b70c62ed3",
+   "label": "mechanical",
+   "category": "move"
+  },
+  {
+   "id": "i122",
+   "repo": "hyprland-community/awesome-hyprland",
+   "sha": "7a9ca0b3d4d028bf8a9a1aff4809efd0657f7cd6",
+   "label": "not"
+  },
+  {
+   "id": "i123",
+   "repo": "alibaba/rax",
+   "sha": "3eb150c48adbf17dab001164646fb5bde7f1c5c4",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i124",
+   "repo": "matomo-org/matomo",
+   "sha": "0c7b0feb58a49717f5fa7cb0139000bda296d02e",
+   "label": "not",
+   "note": "Beklenen test çıktısı değişiyor, yalnızca boşluk"
+  },
+  {
+   "id": "i125",
+   "repo": "google/go-cloud",
+   "sha": "7df327b483534e074a147a92107f308c8003d86b",
+   "label": "mechanical",
+   "category": "move"
+  },
+  {
+   "id": "i126",
+   "repo": "Tencent/MMKV",
+   "sha": "dbd09496f6ef3b1edfb7fc26e0471e8b77d256ce",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i127",
+   "repo": "OSGeo/gdal",
+   "sha": "bec1a77ff2836495135b4a42454e8899e81eab72",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i128",
+   "repo": "WebAssembly/wabt",
+   "sha": "8bde9d740d952c8bfa2c8c304f53ec96ba4eb598",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i129",
+   "repo": "QwenLM/Qwen3",
+   "sha": "1e564aaaa66e2bb407ed61d8f45fe4c36c562115",
+   "label": "not"
+  },
+  {
+   "id": "i130",
+   "repo": "huggingface/sentence-transformers",
+   "sha": "0db9a35d3d4b017aa79dfb7e5c6db78592d4ae23",
+   "label": "mechanical",
+   "category": "move"
+  },
+  {
+   "id": "i131",
+   "repo": "ai/easings.net",
+   "sha": "8ae1c7ff86be537725d10a6c59d976951ff0e088",
+   "label": "mixed",
+   "category": "lint"
+  },
+  {
+   "id": "i132",
+   "repo": "wandb/wandb",
+   "sha": "9b861c8ef7feca4ceceade6fa7a044cf0f0fc3f9",
+   "label": "not"
+  },
+  {
+   "id": "i133",
+   "repo": "n8n-io/n8n",
+   "sha": "11617616cd0645e7903f90b675961b405a02b192",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i134",
+   "repo": "oldratlee/useful-scripts",
+   "sha": "3b92d9d11e79c9b5e36360680701e9bf055cdf4a",
+   "label": "not"
+  },
+  {
+   "id": "i135",
+   "repo": "clash-verge-rev/clash-verge-rev",
+   "sha": "324628dd3d6fd1c4ddc455c422e7a1cb9149b322",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i136",
+   "repo": "turbot/steampipe",
+   "sha": "ef845286c1bdb587bf9e88a837b4ad0c9ea6fcce",
+   "label": "not"
+  },
+  {
+   "id": "i137",
+   "repo": "dbcli/mycli",
+   "sha": "eb4526c66f141734b806d4782968135772f39557",
+   "label": "mixed",
+   "category": "move"
+  },
+  {
+   "id": "i138",
+   "repo": "TypeStrong/ts-node",
+   "sha": "9d05cb684fc3a6e492832100a125ea07d1cc98c5",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i139",
+   "repo": "datajuicer/data-juicer",
+   "sha": "1554138a78e92db882bb07fe68289c4d05f099c2",
+   "label": "not"
+  },
+  {
+   "id": "i140",
+   "repo": "openai/parameter-golf",
+   "sha": "e648137704c0020faff5ca26c9b9d5de76bba6f9",
+   "label": "mechanical",
+   "category": "move"
+  },
+  {
+   "id": "i141",
+   "repo": "filamentphp/filament",
+   "sha": "a70a0560232f6f027e4ad8353c6b9d8d5db99239",
+   "label": "mechanical",
+   "category": "move",
+   "note": "Çeviri anahtarları ve ad alanı toplu yeniden adlandırılmış"
+  },
+  {
+   "id": "i142",
+   "repo": "django/django",
+   "sha": "35319bf12ccefe1911588493484160aa49208f89",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i143",
+   "repo": "lllyasviel/stable-diffusion-webui-forge",
+   "sha": "9c54b78d9dde5601e916f308d9a9d6953ec39430",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i144",
+   "repo": "Cog-Creators/Red-DiscordBot",
+   "sha": "226d8d734de43e1d5ea96a528a8e480641604db1",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i145",
+   "repo": "PostgresApp/PostgresApp",
+   "sha": "a3662502047d49c0f98d3eedfc98b833b1c343db",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i146",
+   "repo": "jackc/pgx",
+   "sha": "72cc95e4dd18576691da38c46c7e6a101869c10a",
+   "label": "mechanical",
+   "category": "move",
+   "note": "Modül yolu v4 -> v5"
+  },
+  {
+   "id": "i147",
+   "repo": "libfuse/sshfs",
+   "sha": "d54c7ecbd618afb4df524e0d96dec7fe7cc2935d",
+   "label": "mixed",
+   "category": "format"
+  },
+  {
+   "id": "i148",
+   "repo": "matomo-org/matomo",
+   "sha": "1d0691ca25da156e4ea3fa2a9eed9be55c9dcdf2",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i149",
+   "repo": "ray-project/ray",
+   "sha": "7a3be2277c1da679b1c1855839b05305079bdbae",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i150",
+   "repo": "gka/chroma.js",
+   "sha": "7fe8198ffea76a7e379f1935d3a3acb48beec713",
+   "label": "not"
+  },
+  {
+   "id": "i151",
+   "repo": "changesets/changesets",
+   "sha": "303cacdde85c94f2ef4d1408b401165ff25d263d",
+   "label": "mixed",
+   "category": "format"
+  },
+  {
+   "id": "i152",
+   "repo": "preservim/tagbar",
+   "sha": "b607006c56b638c2eddb4b48d8d55c7a81855c8b",
+   "label": "mechanical",
+   "category": "lint",
+   "note": "== -> ==# ve =~ -> =~?; büyük/küçük harf ayarına bağlı davranışı sabitliyor"
+  },
+  {
+   "id": "i153",
+   "repo": "vuejs/awesome-vue",
+   "sha": "469692f49fcc458796dc21438e4451e1342a588f",
+   "label": "not"
+  },
+  {
+   "id": "i154",
+   "repo": "cakephp/cakephp",
+   "sha": "192812ee7f94bd3bce6fa34112715702b8054d9c",
+   "label": "mechanical",
+   "category": "header"
+  },
+  {
+   "id": "i155",
+   "repo": "questdb/questdb",
+   "sha": "ff3f706e271362f94ae90d8fb0c407903b58b23c",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i156",
+   "repo": "kwsch/PKHeX",
+   "sha": "6441bdadd8ad664bb720d67ad81573958374f1ef",
+   "label": "not"
+  },
+  {
+   "id": "i157",
+   "repo": "JanDeDobbeleer/oh-my-posh",
+   "sha": "2585b90946cfe3b7dd2824afc08193f0abfdd328",
+   "label": "mechanical",
+   "category": "move"
+  },
+  {
+   "id": "i158",
+   "repo": "guardicore/monkey",
+   "sha": "e74e20536892f756c934f31dd5f2ba1e4acbb8b1",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i159",
+   "repo": "go-pg/pg",
+   "sha": "782c9d35ba243106ba6445fc753c3ac6a14c3324",
+   "label": "mixed",
+   "category": "format",
+   "note": "gofmt ile go mod tidy birlikte"
+  },
+  {
+   "id": "i160",
+   "repo": "cakephp/cakephp",
+   "sha": "be845a3a01e3271fc075e49dcb81d73b0ec169c5",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i161",
+   "repo": "newsnext/newsnow",
+   "sha": "41e746239730e3ee505ee05bf36b992562fc234c",
+   "label": "not"
+  },
+  {
+   "id": "i162",
+   "repo": "brunch/brunch",
+   "sha": "246f88403eb35a96c5136bc2a1619c3f67882911",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i163",
+   "repo": "vuejs/vuepress",
+   "sha": "7d8c08a98b048807d6a83f2498880369ef83c8ec",
+   "label": "not"
+  },
+  {
+   "id": "i164",
+   "repo": "sirredbeard/awesome-wsl",
+   "sha": "221accff78af714c576fddd2805e1ca0e8e7377d",
+   "label": "mixed",
+   "category": "lint"
+  },
+  {
+   "id": "i165",
+   "repo": "Fincept-Corporation/FinceptTerminal",
+   "sha": "e38d5303b518be46e3206c0cde546573d6d516db",
+   "label": "not"
+  },
+  {
+   "id": "i166",
+   "repo": "gpuweb/gpuweb",
+   "sha": "e86e3553e038f96c21dbb19a339db66bbf9cf1c6",
+   "label": "mixed",
+   "category": "move"
+  },
+  {
+   "id": "i167",
+   "repo": "fonttools/fonttools",
+   "sha": "dbe20b7217d4a091bcf2042183f6c360a38fef9b",
+   "label": "mechanical",
+   "category": "move"
+  },
+  {
+   "id": "i168",
+   "repo": "telekom-security/tpotce",
+   "sha": "c659572df1f143fbcecb56515497fcd87f9f0ad9",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i169",
+   "repo": "huggingface/pytorch-image-models",
+   "sha": "47a7b3b5b13cf7a119c736617f4f128aa6489796",
+   "label": "not"
+  },
+  {
+   "id": "i170",
+   "repo": "go-pg/pg",
+   "sha": "6e60d54a787aeebb9d53f446ae93f462d635a8a2",
+   "label": "not"
+  },
+  {
+   "id": "i171",
+   "repo": "apache/mesos",
+   "sha": "61823d33fce0a79a67db3ff29bbfff2e565fbf76",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i172",
+   "repo": "DarthTon/Blackbone",
+   "sha": "eb8e9fd21e0091fbb393952d7e8d5dea04ded3a3",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i173",
+   "repo": "DefinitelyTyped/DefinitelyTyped",
+   "sha": "18d1c4e0b7b846500a2d77091c978d40fc8f7447",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i174",
+   "repo": "nix-community/home-manager",
+   "sha": "1de492f6f8e9937c822333739c5d5b20d93bf49f",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i175",
+   "repo": "frappe/erpnext",
+   "sha": "fed9816213f2237590e04ee6f22ff6c0beb1bedb",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i176",
+   "repo": "rabbitmq/rabbitmq-server",
+   "sha": "4d019b5fc64e7643b76d691fdc084633a5bd4b58",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i177",
+   "repo": "NixOS/nix",
+   "sha": "dcdb254281faf6466de2949a699f3718cfb90a3b",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i178",
+   "repo": "uikit/uikit",
+   "sha": "e6342cf2e0cd2b2e56ec1b948336c23b56495bb1",
+   "label": "mixed",
+   "category": "lint"
+  },
+  {
+   "id": "i179",
+   "repo": "Fincept-Corporation/FinceptTerminal",
+   "sha": "57019a4d1e50f30b00a9377927307de7f37cc34d",
+   "label": "not"
+  },
+  {
+   "id": "i180",
+   "repo": "derv82/wifite2",
+   "sha": "34d6b69b4823db7afa662b0e3ae00197fb216baf",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i181",
+   "repo": "technomancy/leiningen",
+   "sha": "9ecf3e4c53bdbbd4971d34b6a12a2c2b4b0a5735",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i182",
+   "repo": "redis/lettuce",
+   "sha": "0364c29a1107dd09e5ff678ca07d41ab36b81530",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i183",
+   "repo": "modelcontextprotocol/go-sdk",
+   "sha": "e9c5ea242370640778507b8a542dd40de4fa1d01",
+   "label": "mechanical",
+   "category": "move",
+   "note": "tag.* -> jsonrpc2.* toplu değişim"
+  },
+  {
+   "id": "i184",
+   "repo": "huggingface/sentence-transformers",
+   "sha": "3286d0ffee0441ee2228cbe2c47c56509b0de670",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i185",
+   "repo": "PostgresApp/PostgresApp",
+   "sha": "fc6c70ea6dd5a31b33c59ccb1da5b47cbcbfaf8d",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i186",
+   "repo": "cmderdev/cmder",
+   "sha": "d6569192fc91167f555c3eff58402ff01f1197ea",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i187",
+   "repo": "guardian/frontend",
+   "sha": "cbd3515ef191af69f97c20b445d39e1492fe09f5",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i188",
+   "repo": "crimera/piko",
+   "sha": "1fbaf6d79b1836e32d21de3bdbb3d4162b6dbe2d",
+   "label": "mixed",
+   "category": "move",
+   "note": "Sarmalayıcı kaldırılırken hata yakalama davranışı da gitmiş"
+  },
+  {
+   "id": "i189",
+   "repo": "alicevision/Meshroom",
+   "sha": "9b4bd68d5aa9e5c3af5e4bfc4fe6aae06437ca88",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i190",
+   "repo": "statelyai/xstate",
+   "sha": "3449c2c2d6729d3a90855d3dd53273d3a8cf6743",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i191",
+   "repo": "google/grr",
+   "sha": "394f04550627dc3f30925ff3fff6d4bdb7ea332a",
+   "label": "mixed",
+   "category": "format"
+  },
+  {
+   "id": "i192",
+   "repo": "ratatui/ratatui",
+   "sha": "f24517bc5a50a12ae9edebdaa24c9bc5e06debba",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i193",
+   "repo": "requarks/wiki",
+   "sha": "eb66ae608843501ae41b6189237171976641ce6b",
+   "label": "not"
+  },
+  {
+   "id": "i194",
+   "repo": "wix/react-native-navigation",
+   "sha": "6cead57c5f6acc4b761332e4249f28c1cef581b7",
+   "label": "mixed",
+   "category": "format"
+  },
+  {
+   "id": "i195",
+   "repo": "immutable-js/immutable-js",
+   "sha": "0355483c301dba5e215e2c3d113125a274444e38",
+   "label": "mixed",
+   "category": "format",
+   "note": "Prettier 3 biçimlendirmesi; ayrıca .bak dosyaları eklenmiş"
+  },
+  {
+   "id": "i196",
+   "repo": "crablang/crab",
+   "sha": "f97fddab91fbf290ea5b691fe355d6f915220b6e",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i197",
+   "repo": "octalmage/robotjs",
+   "sha": "7408f74056a96827dbc6e75b678bcf98da9c1074",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i198",
+   "repo": "hibiken/asynq",
+   "sha": "604175e6ca4136dd5345e6351e779187cad2843f",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i199",
+   "repo": "jlcodes99/cockpit-tools",
+   "sha": "018555dfc5ae558dfe5945b85953d858c1e87dcf",
+   "label": "not"
+  },
+  {
+   "id": "i200",
+   "repo": "hyperium/hyper",
+   "sha": "f44f7265e09d2192d4bab4f22688e4e0c820c6a2",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i201",
+   "repo": "backnotprop/plannotator",
+   "sha": "ec8342c34a6f71df88baa3a4d65c13cc1f8ea58e",
+   "label": "not"
+  },
+  {
+   "id": "i202",
+   "repo": "django-oscar/django-oscar",
+   "sha": "17d163936e62eb64eaee84ef2957dd4cd940bd5c",
+   "label": "mechanical",
+   "category": "move"
+  },
+  {
+   "id": "i203",
+   "repo": "JordanKnott/taskcafe",
+   "sha": "dc4792f7c215c4260e3cb81ce12bfe6a8f78f480",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i204",
+   "repo": "SwiftyJSON/SwiftyJSON",
+   "sha": "1609d5a7fc5ee84bd69cf253b19f0a15c264042d",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i205",
+   "repo": "apache/iotdb",
+   "sha": "70fc76de8b5a032269b2d4f10b956d045b0e95ec",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i206",
+   "repo": "pytest-dev/pytest",
+   "sha": "f295b0267d14017c95144ed191fbc8ba75aeb789",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i207",
+   "repo": "openai/tart",
+   "sha": "3d0d889c99b68f133c123f61e25c5d6a90b5ecfd",
+   "label": "not",
+   "note": "Boşluklar dize değerlerinin içinde, üretilen parola değişiyor"
+  },
+  {
+   "id": "i208",
+   "repo": "Hacker0x01/react-datepicker",
+   "sha": "1994cb5394cced3458ee94df53a70718ddc03119",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i209",
+   "repo": "jlcodes99/cockpit-tools",
+   "sha": "9fc6361a63e31798f339883ef3260584d53dde9a",
+   "label": "not"
+  },
+  {
+   "id": "i210",
+   "repo": "MaartenGr/BERTopic",
+   "sha": "adf1bdc7fc843460f2d50373bd28b5b717a0f9bc",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i211",
+   "repo": "XAMPPRocky/tokei",
+   "sha": "f356d27ab21e0f93839da90393c0edf9225740c2",
+   "label": "mechanical",
+   "category": "format",
+   "note": "JSON içeriği önce ve sonra aynı (ayrıştırılıp karşılaştırıldı)"
+  },
+  {
+   "id": "i212",
+   "repo": "uikit/uikit",
+   "sha": "41c9181de4a0a6067fd596f65ad5fd4954024dea",
+   "label": "not"
+  },
+  {
+   "id": "i213",
+   "repo": "django-oscar/django-oscar",
+   "sha": "c9af48338d37f4536c1bdcc6d3a6395bf6aacedc",
+   "label": "mixed",
+   "category": "format"
+  },
+  {
+   "id": "i214",
+   "repo": "FLEXTool/FLEX",
+   "sha": "0de3a9d65c54533848b6721d0d66bc3fb0d740fa",
+   "label": "not"
+  },
+  {
+   "id": "i215",
+   "repo": "newsnext/newsnow",
+   "sha": "2ed57d598b8c2b295350d8502882ac5de449283b",
+   "label": "not"
+  },
+  {
+   "id": "i216",
+   "repo": "gorhill/uBlock",
+   "sha": "64cd70664d68afff53b8a5ea84bcee8c7f799cb1",
+   "label": "not"
+  },
+  {
+   "id": "i217",
+   "repo": "obsproject/obs-studio",
+   "sha": "c13357ff91ede253346edd78d1047ffa8eefad00",
+   "label": "not"
+  },
+  {
+   "id": "i218",
+   "repo": "joomla/joomla-cms",
+   "sha": "1e7527b60ec42032abe7bfb9c000bacf38f65845",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i219",
+   "repo": "joeldev/JLRoutes",
+   "sha": "f94df125ab7ac7658d146c3bf4abb1b617b444ce",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i220",
+   "repo": "MithrilJS/mithril.js",
+   "sha": "7c5024f921e2f29f9e3f21ad8474f2d994f1af3b",
+   "label": "not"
+  },
+  {
+   "id": "i221",
+   "repo": "WebAssembly/binaryen",
+   "sha": "b6668d8ca5b08bdf69f057ecdc6ad8a588429761",
+   "label": "not"
+  },
+  {
+   "id": "i222",
+   "repo": "alibaba/rax",
+   "sha": "e4f329d0231a4f6146107786c73b42d724f7bad0",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i223",
+   "repo": "rasbt/LLMs-from-scratch",
+   "sha": "c6b8332a597d84f8b5a40e9eb7644b61c721af09",
+   "label": "not"
+  },
+  {
+   "id": "i224",
+   "repo": "glideapps/quicktype",
+   "sha": "176b79606b93116472819b6d86c81d5ddbdf894b",
+   "label": "not"
+  },
+  {
+   "id": "i225",
+   "repo": "Bogdanp/dramatiq",
+   "sha": "92309ee4977f7d96b7961534dbde28a3b0d779a1",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i226",
+   "repo": "mac-cain13/R.swift",
+   "sha": "e20275091819733db18f617e766e3d662e6c911d",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i227",
+   "repo": "mmp/pbrt-v3",
+   "sha": "9c7cb106aa636553a2b93fa1749564f03ce062bb",
+   "label": "mixed",
+   "category": "format"
+  },
+  {
+   "id": "i228",
+   "repo": "ratatui/ratatui",
+   "sha": "910ad00059c3603ba6b1751c95783f974fde88a1",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i229",
+   "repo": "mgechev/javascript-algorithms",
+   "sha": "51b9215911dc5e9e90bb64733b9cebfafdcedfc6",
+   "label": "not"
+  },
+  {
+   "id": "i230",
+   "repo": "jordansissel/fpm",
+   "sha": "a04a3bcb9a1954acc35a4986906736f73803f5e4",
+   "label": "mechanical",
+   "category": "move"
+  },
+  {
+   "id": "i231",
+   "repo": "BetaSu/just-react",
+   "sha": "2316f46f026e330c2a0ec81207870fb281e7e163",
+   "label": "not"
+  },
+  {
+   "id": "i232",
+   "repo": "stanfordnlp/dspy",
+   "sha": "2787453581a322e19cd597a3372d70c0fa05c310",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i233",
+   "repo": "hust-open-atom-club/linux-insides-zh",
+   "sha": "e006dc83a7d570ee2d5ba5c47924b7aaa9f1f1b0",
+   "label": "not"
+  },
+  {
+   "id": "i234",
+   "repo": "apache/datafusion",
+   "sha": "4055c003c8a5a3ee672f48f09fe57b43432c3fdb",
+   "label": "not"
+  },
+  {
+   "id": "i235",
+   "repo": "aio-libs/aiohttp",
+   "sha": "32833c3fe081ff75c0b08ace9cc71e821a72fc5e",
+   "label": "mechanical",
+   "category": "lint"
+  },
+  {
+   "id": "i236",
+   "repo": "artilleryio/artillery",
+   "sha": "4b268b5b594b6964330325606ddaa8ee74b04dd6",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i237",
+   "repo": "AssetRipper/AssetRipper",
+   "sha": "30d743b2d4bcebc76923fd6855226648dc0595f0",
+   "label": "mechanical",
+   "category": "move"
+  },
+  {
+   "id": "i238",
+   "repo": "pyinfra-dev/pyinfra",
+   "sha": "2d4792eba3233c77a298d86e9638434688e3a1c5",
+   "label": "mechanical",
+   "category": "format"
+  },
+  {
+   "id": "i239",
+   "repo": "dabeaz-course/practical-python",
+   "sha": "5cf8ec3593f85a59522b684f7df6e38b97aafec3",
+   "label": "not"
+  },
+  {
+   "id": "r000",
+   "repo": "zhaoxin94/awesome-domain-adaptation",
+   "sha": "9dea81c7d9d60b3282ccf86d6e30db064ab16855",
+   "label": "not",
+   "note": "README'ye yeni makale bağlantıları eklenmiş"
+  },
+  {
+   "id": "r001",
+   "repo": "Hacker0x01/react-datepicker",
+   "sha": "d31214d1458b009bceb7ccd14da1691fe1ef0264",
+   "label": "not",
+   "note": "Karma yapılandırmasından webpack DefinePlugin kaldırılmış"
+  },
+  {
+   "id": "r002",
+   "repo": "changesets/changesets",
+   "sha": "068d933eee9abae2d6075030ac41aaa5d3677403",
+   "label": "not",
+   "note": "ESLint v10 ve bağımlılık yükseltmesi; yapılandırma ve yarn.lock baskın"
+  },
+  {
+   "id": "r003",
+   "repo": "obsproject/obs-studio",
+   "sha": "30b63c68490be1b0e0cb250a61c9eca1b01c9076",
+   "label": "mechanical",
+   "category": "lint",
+   "note": "Tek satırlık bloklara süslü parantez eklenmiş; başka fark yok"
+  },
+  {
+   "id": "r004",
+   "repo": "dahlbyk/posh-git",
+   "sha": "cf1b9bca536fe10c4e694382c51ff3d809b8fc4e",
+   "label": "mechanical",
+   "category": "format",
+   "note": "Sekme girintisi boşluğa çevrilmiş; -w diff boş"
+  },
+  {
+   "id": "r005",
+   "repo": "BishopFox/sliver",
+   "sha": "e89280d64a09a7a6f8879d2540a709d53290f116",
+   "label": "not",
+   "note": "Vendor bağımlılık güncellemesi (modernc.org/sqlite)"
+  },
+  {
+   "id": "r006",
+   "repo": "logto-io/logto",
+   "sha": "e1de6c0a20803717c94e283f83a180c015f04a49",
+   "label": "not",
+   "note": "Yeni ifadeler, arayüz ve mantık değişikliği"
+  },
+  {
+   "id": "r007",
+   "repo": "alacritty/alacritty",
+   "sha": "12afbd007db8a8995617b3e7ebda3840860bbadc",
+   "label": "mechanical",
+   "category": "lint",
+   "note": "Clippy: referans yerine değerle geçirme; davranış aynı"
+  },
+  {
+   "id": "r008",
+   "repo": "rasbt/LLMs-from-scratch",
+   "sha": "c745ded43dfddd13540bcfdc287eba20da920df2",
+   "label": "mixed",
+   "category": "format",
+   "note": "Notebook widget metadata'sı yeniden girintilenmiş; elle state/version alanları ve README'ye görsel eklenmiş"
+  },
+  {
+   "id": "r009",
+   "repo": "pytorch/vision",
+   "sha": "a335d916db0694770e8152f41e19195de3134523",
+   "label": "mechanical",
+   "category": "format",
+   "note": "Test parametre listeleri tek satıra toplanmış; değerler aynı"
+  },
+  {
+   "id": "r010",
+   "repo": "crmeb/CRMEB",
+   "sha": "78c3b71524afdecffddcb01c04a99dc947eed68f",
+   "label": "not",
+   "note": "Yeniden üretilmiş derleme çıktısı"
+  },
+  {
+   "id": "r011",
+   "repo": "burrowers/garble",
+   "sha": "87ebebb520af0cc1fbb0978025a416aa8c5a2300",
+   "label": "mechanical",
+   "category": "format",
+   "note": "testscript içindeki Go kodu gofmt ile biçimlendirilmiş; CONTRIBUTING'e 3 satır eklenmiş"
+  },
+  {
+   "id": "r012",
+   "repo": "TanStack/virtual",
+   "sha": "3a1c256b0a307cad0574e974676f3b42d93bb478",
+   "label": "not",
+   "note": "ResizeObserver yoksa erken dönüş eklenmiş; hata düzeltmesi"
+  },
+  {
+   "id": "r013",
+   "repo": "kanidm/kanidm",
+   "sha": "7964f55d59213abbe1ec18a492f0abd4ed2a173b",
+   "label": "not",
+   "note": "Clippy düzeltmeleri var, ama yeniden üretilmiş wasm/js, belge metni ve log davranışı değişikliği ağır basıyor"
+  },
+  {
+   "id": "r014",
+   "repo": "spotDL/spotify-downloader",
+   "sha": "9d558752d7f7109dc49e586fa20bc21d3d3065c1",
+   "label": "not",
+   "note": "Python girintisi for-else'i if-else'e çeviriyor; davranış değişiyor"
+  },
+  {
+   "id": "r015",
+   "repo": "ankidroid/Anki-Android",
+   "sha": "b50da47cb635ac0acb5c9cbf0a6ab4cc7c00d1f7",
+   "label": "not",
+   "note": "Crowdin çeviri güncellemesi; metin değişiyor, yeni dizge ekleniyor"
+  },
+  {
+   "id": "r016",
+   "repo": "unit8co/darts",
+   "sha": "3416fc7fb1986687d800ab06594c901f93879e44",
+   "label": "mechanical",
+   "category": "format",
+   "note": "black çalıştırılmış; birkaç eksik f-string öneki dışında davranış aynı"
+  },
+  {
+   "id": "r017",
+   "repo": "MaartenGr/BERTopic",
+   "sha": "6ed123ecc4aec9da26bd48748df670cd5b42b3cd",
+   "label": "mechanical",
+   "category": "format",
+   "note": "pre-commit ile satır sonu boşluk/dosya sonu temizliği; hook ve CI yapılandırması küçük kısım"
+  },
+  {
+   "id": "r018",
+   "repo": "bytedance/flowgram.ai",
+   "sha": "676e2202eb82d67366bad0fa66fb99ebe97b2554",
+   "label": "not",
+   "note": "Belgelerde bozuk URL'lerin düzeltilmesi; belge içeriği değişiyor"
+  },
+  {
+   "id": "r019",
+   "repo": "gka/chroma.js",
+   "sha": "97cc4223f4278aabc3fe99275305a759b1cbdaae",
+   "label": "mixed",
+   "category": "move",
+   "note": "csl adı hcl yapılmış (genel API dahil); ayrıca sürüm yükseltme ve yeniden üretilmiş dist"
+  },
+  {
+   "id": "r020",
+   "repo": "django/django",
+   "sha": "7119f40c9881666b6f9b5cf7df09ee1d21cc8344",
+   "label": "mechanical",
+   "category": "format",
+   "note": "Satırlar 88 karaktere sığdırılmış; davranış aynı"
+  },
+  {
+   "id": "r021",
+   "repo": "valhalla/valhalla",
+   "sha": "4a691800566a97526f1ad8b05d2d49702cbeb024",
+   "label": "mechanical",
+   "category": "lint",
+   "note": "clang-tidy ile süslü parantez ekleme; CI/tidy yapılandırması satırların çok küçük kısmı"
+  },
+  {
+   "id": "r022",
+   "repo": "thephpleague/flysystem",
+   "sha": "6b81890fd8600da53af5b1f3cefd8410f76f3aba",
+   "label": "not",
+   "note": "PHP-CS-Fixer 3.x bağımlılık ve yapılandırma güncellemesi"
+  },
+  {
+   "id": "r023",
+   "repo": "ethz-asl/kalibr",
+   "sha": "004fc9cb742cca5fe916407e1248ee83d9ec5c63",
+   "label": "not",
+   "note": "Derleyici bayrakları (-march, -msse) kaldırılmış"
+  }
+ ],
+ "process": "A language model (Claude Opus 5.6) proposed each label from rating.html; the author reviewed every proposal and decided each label."
+}

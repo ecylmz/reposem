@@ -1,0 +1,105 @@
+{
+ "threshold": 0.8972215572943543,
+ "strata": {
+  "A": {
+   "drawn": 100,
+   "labelled": 100,
+   "unsure": 0,
+   "mechanical": 56,
+   "mechanical_or_mixed": 73,
+   "share_strict": 0.56,
+   "ci_strict": [
+    0.4622792771125631,
+    0.6532813459903167
+   ],
+   "share_loose": 0.73,
+   "ci_loose": [
+    0.6356769977376873,
+    0.8073053908233518
+   ],
+   "categories": {
+    "move": 11,
+    "lint": 16,
+    "format": 42,
+    "other": 3,
+    "header": 1
+   },
+   "pool_size": 203
+  },
+  "B": {
+   "drawn": 40,
+   "labelled": 40,
+   "unsure": 0,
+   "mechanical": 3,
+   "mechanical_or_mixed": 4,
+   "share_strict": 0.075,
+   "ci_strict": [
+    0.025835556771858226,
+    0.19864530159097524
+   ],
+   "share_loose": 0.1,
+   "ci_loose": [
+    0.03957888759557486,
+    0.23052074380473897
+   ],
+   "categories": {
+    "move": 3,
+    "lint": 1
+   },
+   "pool_size": 29705
+  },
+  "C": {
+   "drawn": 50,
+   "labelled": 50,
+   "unsure": 0,
+   "mechanical": 42,
+   "mechanical_or_mixed": 48,
+   "share_strict": 0.84,
+   "ci_strict": [
+    0.7148551903823401,
+    0.9166267863791231
+   ],
+   "share_loose": 0.96,
+   "ci_loose": [
+    0.8653966212204534,
+    0.9889613473391734
+   ],
+   "categories": {
+    "format": 33,
+    "lint": 11,
+    "header": 2,
+    "move": 2
+   },
+   "pool_size": 2200
+  },
+  "D": {
+   "drawn": 50,
+   "labelled": 50,
+   "unsure": 0,
+   "mechanical": 31,
+   "mechanical_or_mixed": 35,
+   "share_strict": 0.62,
+   "ci_strict": [
+    0.4815019502239357,
+    0.7413740415742278
+   ],
+   "share_loose": 0.7,
+   "ci_loose": [
+    0.562493877226366,
+    0.8089661091039063
+   ],
+   "categories": {
+    "lint": 10,
+    "format": 22,
+    "header": 1,
+    "move": 2
+   },
+   "pool_size": 628
+  }
+ },
+ "intra_rater": {
+  "pairs": 24,
+  "agreement": 1.0,
+  "kappa": 1.0
+ }
+}

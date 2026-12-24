@@ -2,7 +2,7 @@
 
 This package accompanies an article by Emre Can Yılmaz on project-declared ignore revisions and line-based ownership.
 
-The study uses a census of 435 GitHub repositories with at least 5,000 stars. It measures how honoring a repository's `.git-blame-ignore-revs` file changes `git blame` attribution and line-based ownership measures (RQ1 to RQ4). Version 2.0.0 adds the folder `detector/`: a detector that is trained on the project declarations and recommends which commits blame should ignore, evaluated on held-out repositories (RQ5 and RQ6) and applied to 150 popular repositories that declare nothing (RQ7).
+The study uses a census of 435 GitHub repositories with at least 5,000 stars. It measures how honoring a repository's `.git-blame-ignore-revs` file changes `git blame` attribution and line-based ownership measures (RQ1 to RQ4). The folder `detector/` holds a detector that is trained on the project declarations and recommends which commits blame should ignore (RQ5). It is evaluated on held-out repositories and applied to 150 popular repositories that declare nothing. Version 2.1.0 adds a validation sample of 240 commits with reviewed labels.
 
 ## Contents
 
@@ -28,26 +28,29 @@ The study uses a census of 435 GitHub repositories with at least 5,000 stars. It
 
 | Path | Content |
 |---|---|
-| `detector/protocol.md`, `detector/decisions.md` | The study protocol, written before the experiments, and every later decision, deviation, run note, and checkpoint. The final data stayed closed until the tag `analysis-freeze`. |
 | `detector/configs/detector.json` | Paths, seeds, split fraction, flag rate, number of folds, and bootstrap resamples. |
-| `detector/src/` | Commit features (`common.py`, `features.py`), the labeled and unlabeled pools and the repository split (`pools.py`), the size-matched unlabeled commits (`matched_pool.py`), model selection on development repositories (`develop_matched.py`), leakage checks (`leakage.py`), the blame lanes with the detected ignore list (`lanes.py`), the RQ7 sample (`rq7_frame.py`), the frozen analysis (`analyze.py`), and the macro file writer (`paper_numbers.py`). `develop.py` is the first design that decision D-005 replaced. |
+| `detector/src/` | Commit features (`common.py`, `features.py`), the labeled and unlabeled pools and the repository split (`pools.py`), the size-matched unlabeled commits (`matched_pool.py`), model selection on development repositories (`develop_matched.py`), leakage checks (`leakage.py`), the blame lanes with the detected ignore list (`lanes.py`), the RQ7 sample (`rq7_frame.py`), the frozen analysis (`analyze.py`), the macro file writer (`paper_numbers.py`), and the validation sample (`human_sample.py`, with the rating page template `human_rating.template.html`). `develop.py` is an earlier design of the model selection that the final model does not use. |
 | `detector/results/<run>/` | One folder per recorded run. Each holds `run.json` (commit, command, times, exit status, input checksums) and `run.log`. |
 | `detector/results/analysis-final/` | Per-repository tables and `analysis.json` of the frozen analysis on the final repositories. |
-| `detector/results/numbers.json`, `detector/paper/numbers.tex` | The values that the article reports for RQ5 to RQ7. |
+| `detector/results/numbers.json`, `detector/paper/numbers.tex` | The values that the article reports for RQ5. |
+| `detector/results/human-validation/` | The validation sample: the detector scores of up to 200 uniformly drawn commits per RQ5 reach repository (`rq7_scores.csv`), the drawn items with their diffs (`items.json`), the stratum of each item (`key.json`), the rating page (`rating.html`), the reviewed labels (`labels.json`), the shares per stratum (`analysis.json`), and the macros (`numbers_validation.tex`). |
 
-The planned analyses are RQ5 (detection on 162 held-out repositories, primary measure size-matched PU-AUC), RQ6 (recovery and reassignment of the detected list against `-w` and `-w -M -C` on the same repositories), and the two ablations. RQ7 is descriptive. Every other analysis is exploratory.
+RQ5 of the article has three parts: ranking (detection on 162 held-out repositories, primary measure size-matched PU-AUC), attribution (recovery and reassignment of the detected list against `-w` and `-w -M -C` on the same repositories), and reach (the detected list in 150 repositories without an ignore file). The ranking, the attribution, and the two ablations are planned, the reach is descriptive. The folder and key names `rq5`, `rq6`, and `rq7` refer to these three parts. Every other analysis is exploratory, and so is the validation sample, which was drawn after the final evaluation.
 
 | RQ | Label | Result files | Macros |
 |---|---|---|---|
-| RQ5 detection | planned | `detector/results/analysis-final/analysis.json` (`rq5`), `rq5_repo.csv` | `\DetMatched*`, `\DetUniform*`, `\DetRecall*`, `\DetFlagged*` |
-| RQ6 attribution | planned | `detector/results/rq6-final/`, `analysis.json` (`rq6`), `rq6_repo.csv` | `\DetSix*` |
-| RQ7 reach | planned (descriptive) | `detector/results/rq7-final/`, `analysis.json` (`rq7`), `rq7_repo.csv` | `\DetSeven*` |
-| RQ5 checks (pooled measures, logistic regression, subsets, flag rates, content of flagged commits, label shuffles) | exploratory | `detector/results/exploratory/rq5-checks/summary.json` | `\DetX*` |
-| RQ6 with keyword and size lists | exploratory | `detector/results/exploratory/rq6-lists/`, `rq6-lists-tests/tests.json` | `\DetXList*` |
+| RQ5 ranking | planned | `detector/results/analysis-final/analysis.json` (`rq5`), `rq5_repo.csv` | `\DetMatched*`, `\DetUniform*`, `\DetRecall*`, `\DetFlagged*` |
+| RQ5 attribution | planned | `detector/results/rq6-final/`, `analysis.json` (`rq6`), `rq6_repo.csv` | `\DetSix*` |
+| RQ5 reach | planned (descriptive) | `detector/results/rq7-final/`, `analysis.json` (`rq7`), `rq7_repo.csv` | `\DetSeven*` |
+| RQ5 ranking checks (pooled measures, logistic regression, subsets, flag rates, content of flagged commits, label shuffles) | exploratory | `detector/results/exploratory/rq5-checks/summary.json` | `\DetX*` |
+| RQ5 attribution with keyword and size lists | exploratory | `detector/results/exploratory/rq6-lists/`, `rq6-lists-tests/tests.json` | `\DetXList*` |
+| Validation sample (four strata, 240 commits) | exploratory | `detector/results/human-validation/analysis.json` | `\Val*` |
 
 To suggest an ignore file for another repository with the frozen detector, run `python src/suggest.py /path/to/repo > .git-blame-ignore-revs` in `detector/` with the packages of `detector/requirements.txt`. The script prints each flagged commit with its date, author, and subject as a comment. Review the list before you commit it.
 
-To rebuild the RQ5 to RQ7 numbers from the deposited result files, run `make numbers` in `detector/` (minutes; needs only the files in this package). `make reproduce` reruns the blame lanes of the final evaluation. It needs the clones of the 162 final and 150 RQ7 repositories (about 140 GB) and takes several hours.
+To rebuild the RQ5 numbers from the deposited result files, run `make numbers` in `detector/` (minutes; needs only the files in this package). `make validation` rebuilds the shares of the validation sample from `labels.json`. `make reproduce` reruns the blame lanes of the final evaluation. It needs the clones of the 162 final and 150 reach repositories (about 140 GB) and takes several hours.
+
+The validation sample has four strata: commits that the detector flags (A, 100) and does not flag (B, 40) among the uniformly drawn commits of the reach repositories, declared commits of the final repositories (C, 50), and unlabeled commits of the final repositories that the detector flags (D, 50). `python src/human_sample.py score`, `draw`, and `page` redraw the sample and need the same clones. The rating page shows each commit with its subject, statistics, and diff, in random order and without stratum or score. Each commit is labeled mechanical, mixed, not mechanical, or unsure. A language model (Claude Opus 5.6) proposed a label for each commit from the rating page alone. The author reviewed every proposal and decided each label.
 
 ## Privacy
 
